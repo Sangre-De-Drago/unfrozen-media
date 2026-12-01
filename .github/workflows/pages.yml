@@ -35,3 +35,5 @@ jobs:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1200000      # 20 min instead of the default 10: a large deployment should finish rather than be cancelled

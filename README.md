@@ -16,7 +16,7 @@ GitHub aborts a Pages deployment after 10 minutes. At 5-6 GB the site no longer 
 - the site is built by `.github/workflows/pages.yml` without `src_img/` and `tools/`;
 - a folder of `drafts/` leaves the site once every reel in it is out and nothing reads it any more. Kept until then: drafts on the release plan or not yet published, and the reels other work is cut from (`appad1127` - the app ad behind every ending card; `boro1114/B2` - the 73 reels; `bmw0wfukt`, `sun1126` - hooks of the app ad; `caco1125` - the Caco story; `chandbaori1128/V1` - the voiced versions).
 
-Removed folders stay in the history. A whole folder comes back with `git checkout <commit> -- drafts/<folder>`, one file without touching the tree with `git show <commit>:drafts/<folder>/<file> > <file>`:
+Removed folders stay in the history on GitHub. The working clone may be shallow (since 04.12.2026 the cloud copy keeps only the latest commit, without old file contents): first `git fetch origin <commit>` (or `git fetch --unshallow`). A whole folder comes back with `git checkout <commit> -- drafts/<folder>`, one file without touching the tree with `git show <commit>:drafts/<folder>/<file> > <file>`:
 
 | Removed | Folders | Commit that still has them |
 |---|---|---|

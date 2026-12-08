@@ -1,0 +1,13 @@
+# Dendera, full size of the files chosen from dendera1: the Description de l'Egypte engraving of the circular zodiac, the Louvre photo, the crypt relief, a Hathor capital (Beato), a naos sistrum (MET), the eclipse discs
+width: 4600
+file: File:Denderah (Dandara) (Tentyris). Zodiaque sculpté au plafond de l'une des salles supérieures du Grand Temple (NYPL b14212718-1268116).jpg
+width: 3100
+file: File:Zodiaque de Dendéra - Musée du Louvre Antiquités Egyptiennes D 38 ; E 13482.jpg
+width: 2500
+file: File:Hathor Temple Reliefs at Dendera (XI).jpg
+width: 2400
+file: File:Antonio Beato - Dendera, Interior of the Temple, Hathor Capitals - 1993.98 - Cleveland Museum of Art.tif
+width: 2200
+file: File:Naos Sistrum with the name of Apries MET DP311618.jpg
+width: 2300
+file: File:P1070095 Louvre zodiaque de Dendera D38 éclipses rwk.JPG

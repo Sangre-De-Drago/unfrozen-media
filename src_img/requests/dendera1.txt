@@ -1,0 +1,9 @@
+# The Dendera zodiac (Louvre; Description de l'Egypte engraving), the temple of Hathor at Dendera (columns, old photographs, the "Dendera light" reliefs), the sistrum, the Paris Codex "zodiac" of the Maya
+width: 800
+search: Dendera zodiac
+search: Zodiaque de Denderah Description de l'Egypte
+search: Dendera light relief crypt
+search: Dendera temple Hathor columns hypostyle
+search: Dendera temple 19th century photograph
+search: sistrum Hathor naos
+search: Paris Codex zodiac

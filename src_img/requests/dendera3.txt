@@ -1,0 +1,5 @@
+# Dendera: the crypt reliefs with the snake in the oval ("Dendera light"), whole scene, free licence (Olaf Tausch, CC BY 3.0)
+width: 3000
+file: File:Dendera Krypta 48.jpg
+width: 1000
+search: Dendera Krypta

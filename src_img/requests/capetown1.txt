@@ -1,0 +1,8 @@
+# Cape Town: the Castle of Good Hope - old VOC plans, views from above, the gate with the bell tower, the Noon Gun, old charts of Table Bay (capetown/PROMPT_capetown_castle_series.md)
+width: 800
+cat: Category:Castle of Good Hope
+search: Castle of Good Hope plan plattegrond Kasteel de Goede Hoop
+search: Castle of Good Hope aerial
+search: Kaart Tafelbaai Kasteel Kaap de Goede Hoop
+search: Noon Gun Cape Town Signal Hill
+search: Castle of Good Hope bell tower gate

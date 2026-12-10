@@ -1,0 +1,8 @@
+# Gloucester Cathedral: the cloister (the oldest surviving fan vault), drawings of the vault, the east window, the tower with Great Peter (gloucester/PROMPT_gloucester_series.md)
+width: 800
+file: File:The Cloisters of Gloucester Cathedral.jpg
+cat: Category:Cloisters of Gloucester Cathedral
+search: Gloucester Cathedral cloister fan vault
+search: Gloucester Cathedral engraving plan Britton
+search: Gloucester Cathedral east window choir
+search: Gloucester Cathedral lavatorium carrels

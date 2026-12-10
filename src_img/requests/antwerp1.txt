@@ -1,0 +1,8 @@
+# Antwerp: the citadel of 1567 on old maps, the walls, the Brialmont forts and the fort rings (antwerp/PROMPT_antwerp_forts_series.md)
+width: 800
+cat: Category:Citadel of Antwerp
+search: Antverpia Braun Hogenberg
+search: Antwerp citadel plan 16th century
+search: Antwerpen kaart forten Brialmont 1870
+search: Fort Antwerpen Brialmont plan luchtfoto
+search: Stelling van Antwerpen kaart fortengordel

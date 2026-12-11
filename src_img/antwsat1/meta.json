@@ -1,0 +1,35 @@
+{
+ "meta": [],
+ "categories": {},
+ "clips": [
+  {
+   "tiles": "eox-s2 12 51.42 4.12 51.00 4.74",
+   "file": "m000_eox-s2_z12.jpg",
+   "origin_tile": [
+    2094,
+    1363
+   ],
+   "z": 12,
+   "missing": 0,
+   "credit": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0",
+   "from": "tiles: eox-s2 12 51.42 4.12 51.00 4.74"
+  },
+  {
+   "tiles": "eox-s2 13 51.27 4.32 51.17 4.48",
+   "file": "m001_eox-s2_z13.jpg",
+   "origin_tile": [
+    4194,
+    2732
+   ],
+   "z": 13,
+   "missing": 0,
+   "credit": "Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0",
+   "from": "tiles: eox-s2 13 51.27 4.32 51.17 4.48"
+  },
+  {
+   "overpass": "[out:json][timeout:120];(nwr[\"historic\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"military\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"name\"~\"^(Fort|Schans|Redoute)\"](51.0,4.1,51.42,4.76););out center tags;",
+   "error": "HTTP Error 502: Bad Gateway",
+   "from": "overpass: [out:json][timeout:120];(nwr[\"historic\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"military\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"name\"~\"^(Fort|Schans|Redoute)\"](51.0,4.1,51.42,4.76););out center tags;"
+  }
+ ]
+}

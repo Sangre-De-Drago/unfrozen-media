@@ -1,0 +1,5 @@
+# Sardinia at working size for the plasma reels (owner 11.12.2026 14:18): Sa Perda Pinta close-up (R. G. Ballore, CC BY-SA 4.0), the spirals of Pala Larga III, Bonorva (N. Castangia, CC BY 3.0)
+width: 1800
+file: File:Sa Perda Pintà - (Stele di Boeli) MAMOIADA - .jpg
+file: File:Bonorva Pala-Larga-III.jpg
+file: File:Perda Pintà .jpg

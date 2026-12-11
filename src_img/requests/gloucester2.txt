@@ -1,0 +1,13 @@
+# Gloucester Cathedral, round 2 (owner 11.12.2026 09:19): the ceilings themselves - the fan vault of the cloister seen from below, the vaults of the choir, the Lady Chapel and the tower, their bosses and roundels; Howard's plates of 1911 at full size for measuring
+file: File:Howard 1911 Plate 03 Gloucester 913.jpg
+file: File:Howard 1911 Plate 33 Gloucester 929.jpg
+file: File:Howard 1911 Plate 04 1 Gloucester 912.jpg
+width: 2000
+search: Gloucester Cathedral Michael D Beckwith
+search: Gloucester Cathedral cloister ceiling fan vault
+search: Gloucester Cathedral choir vault bosses
+search: Gloucester Cathedral Lady Chapel vault
+search: Gloucester Cathedral tower crossing vault
+search: Gloucester Cathedral lavatorium
+cat: Category:Vaults in Gloucester Cathedral
+cat: Category:Choir of Gloucester Cathedral

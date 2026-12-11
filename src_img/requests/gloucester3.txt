@@ -1,0 +1,5 @@
+# Gloucester Cathedral: Howard's plates of 1911 (public domain) at full size, to measure the cloister vault on them (owner 11.12.2026 09:19)
+width: 3600
+file: File:Howard 1911 Plate 03 Gloucester 913.jpg
+file: File:Howard 1911 Plate 33 Gloucester 929.jpg
+file: File:Howard 1911 Plate 04 1 Gloucester 912.jpg

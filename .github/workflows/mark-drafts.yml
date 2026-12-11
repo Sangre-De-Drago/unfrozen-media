@@ -1,0 +1,45 @@
+name: mark-drafts
+on:
+  push:
+    paths: ['marks/requests/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: mark-drafts
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            marks
+            drafts/cdm1211
+            drafts/cape1211
+            drafts/antw1211
+            drafts/shiva1211
+            drafts/plasma1211
+            drafts/glou1211
+          sparse-checkout-cone-mode: true
+      - name: Install ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Work the handle into the requested drafts
+        run: |
+          todo=""
+          for f in marks/requests/*.json; do b=$(basename "$f" .json); [ -f "marks/done/$b.json" ] || todo="$todo $b"; done
+          echo "batches:$todo"
+          [ -n "$todo" ] && python3 tools/mark_drafts.py $todo || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A marks drafts
+          git diff --cached --quiet || git commit -m "Drafts: @unfrozen.music worked into $(ls marks/done | tr '\n' ' ')"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
+      - name: Deploy the site (a push by this job does not start the pages workflow by itself)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main

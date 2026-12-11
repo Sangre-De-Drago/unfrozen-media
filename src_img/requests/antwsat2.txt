@@ -1,0 +1,2 @@
+# The points of Antwerp's rings from OpenStreetMap (the first try, antwsat1, met a busy server)
+overpass: [out:json][timeout:120];(nwr["historic"="fort"](51.0,4.1,51.42,4.76);nwr["name"~"^(Fort|Schans|Redoute)"](51.0,4.1,51.42,4.76););out center tags;

@@ -119,8 +119,16 @@ CREDITS = {'usgs-imagery': 'USGS The National Map (public domain)', 'usgs-topo':
            'eox-s2': 'Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'}
 def overpass(q, root, n):
     """OpenStreetMap data for one Overpass QL query, saved as JSON (data (c) OpenStreetMap contributors, ODbL)"""
-    req = urllib.request.Request('https://overpass-api.de/api/interpreter', data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=180) as r: d = json.loads(r.read().decode('utf-8'))
+    d, err = None, None
+    for ep in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'):
+        for k in range(2):
+            try:
+                req = urllib.request.Request(ep, data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': UA})
+                with urllib.request.urlopen(req, timeout=180) as r: d = json.loads(r.read().decode('utf-8'))
+                break
+            except Exception as e: err = e; time.sleep(5)
+        if d is not None: break
+    if d is None: raise err
     fn = os.path.join(root, 'osm%03d.json' % n); json.dump(d, open(fn, 'w'), ensure_ascii=False, indent=0)
     return dict(overpass=q, file=os.path.basename(fn), elements=len(d.get('elements', [])), credit='(c) OpenStreetMap contributors, ODbL')
 def tiles(spec, root, n):

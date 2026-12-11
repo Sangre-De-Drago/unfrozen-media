@@ -12,6 +12,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read        # the deploy step looks up this run's github-pages artifact
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -53,6 +54,36 @@ jobs:
         with:
           path: .
       - id: deployment
-        uses: actions/deploy-pages@v4
+        # Instead of actions/deploy-pages: it caps its wait at 10 minutes and then CANCELS the deployment.  On 11.12.2026 GitHub's file sync took
+        # 9.5 minutes for the 1.3 GB site and the deployment was cancelled a few seconds before it would have finished.  This step creates the
+        # deployment through the same REST API (POST /pages/deployments) and waits up to 45 minutes; it never cancels.  If it fails, the old
+        # site stays live.
+        uses: actions/github-script@v7
         with:
-          timeout: 1200000      # 20 min instead of the default 10: a large deployment should finish rather than be cancelled
+          script: |
+            const {owner, repo} = context.repo
+            const sleep = ms => new Promise(r => setTimeout(r, ms))
+            let art
+            for (let i = 0; i < 10 && !art; i++) {
+              const r = await github.rest.actions.listWorkflowRunArtifacts({owner, repo, run_id: context.runId, name: 'github-pages'})
+              art = r.data.artifacts[0]
+              if (!art) await sleep(3000)
+            }
+            if (!art) { core.setFailed('no github-pages artifact in this run'); return }
+            core.info(`artifact ${art.id}: ${(art.size_in_bytes / 1e6).toFixed(0)} MB`)
+            const dep = (await github.request('POST /repos/{owner}/{repo}/pages/deployments', {
+              owner, repo, artifact_id: art.id, pages_build_version: context.sha, oidc_token: await core.getIDToken()})).data
+            core.setOutput('page_url', dep.page_url)
+            const statusUrl = dep.status_url || `/repos/${owner}/${repo}/pages/deployments/${dep.id || context.sha}`
+            core.info(`deployment ${dep.id}`)
+            const t0 = Date.now(); let last = '', errors = 0
+            while (Date.now() - t0 < 45 * 60 * 1000) {
+              await sleep(15000)
+              let st
+              try { st = (await github.request('GET ' + statusUrl)).data.status; errors = 0 }
+              catch (e) { core.info('status read failed: ' + e.message); if (++errors >= 10) { core.setFailed('cannot read the deployment status'); return } continue }
+              if (st !== last) { core.info(`${Math.round((Date.now() - t0) / 1000)} s: ${st}`); last = st }
+              if (st === 'succeed') { core.info('the site is deployed'); return }
+              if (/failed|cancel|lost|error/.test(st || '')) { core.setFailed('deployment ' + st); return }
+            }
+            core.setFailed('not deployed after 45 minutes (left running, not cancelled)')

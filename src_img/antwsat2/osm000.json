@@ -1,0 +1,5137 @@
+{
+"version": 0.6,
+"generator": "Overpass API 0.7.62.11 87bfad18",
+"osm3s": {
+"timestamp_osm_base": "2026-12-11T13:38:09Z",
+"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+},
+"elements": [
+{
+"type": "node",
+"id": 196084210,
+"lat": 51.1650299,
+"lon": 4.4056105,
+"tags": {
+"name": "Fort 6",
+"place": "locality",
+"wikidata": "Q2199270",
+"wikipedia": "nl:Fort 6"
+}
+},
+{
+"type": "node",
+"id": 227014270,
+"lat": 51.1653117,
+"lon": 4.3482377,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/11468",
+"historic": "fort",
+"image": "http://commons.wikimedia.org/wiki/File:Fort_8_Hoboken_Entrance.jpg",
+"name": "Fort 8",
+"place": "locality",
+"ref:OnroerendErfgoed": "11468",
+"wikidata": "Q2272576",
+"wikipedia": "nl:Fort 8"
+}
+},
+{
+"type": "node",
+"id": 248014703,
+"lat": 51.0610344,
+"lon": 4.4622315,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"access": "private",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/1696",
+"historic": "fort",
+"image": "http://www.flickr.com/photos/erfgoed/3068230420/",
+"name": "Fort van Walem",
+"place": "locality",
+"ref:OnroerendErfgoed": "1696",
+"wikidata": "Q4731702",
+"wikipedia": "nl:Fort van Walem"
+}
+},
+{
+"type": "node",
+"id": 497545853,
+"lat": 51.1353734,
+"lon": 4.4446792,
+"tags": {
+"addr:city": "Kontich",
+"addr:country": "BE",
+"addr:housenumber": "4",
+"addr:postcode": "2550",
+"addr:street": "Gemeenteplein",
+"amenity": "restaurant",
+"contact:email": "contact@fortuinkontich.be",
+"contact:facebook": "https://www.facebook.com/fortuinkontich/",
+"contact:instagram": "fortuin.kontich",
+"contact:phone": "+32 3 290 44 33",
+"contact:tripadvisor": "https://www.tripadvisor.be/Restaurant_Review-g790143-d23950431-Reviews-Fortuin_Kontich-Kontich_Antwerp_Province.html",
+"contact:website": "https://www.fortuinkontich.be/",
+"name": "Fortuin",
+"opening_hours": "Mo,Th,Fr,Sa,Su 12:00-14:30,18:00-21:30",
+"opening_hours:url": "https://www.fortuinkontich.be/contact/",
+"outdoor_seating": "yes",
+"reservation": "yes",
+"source:opening_hours": "website"
+}
+},
+{
+"type": "node",
+"id": 684721638,
+"lat": 51.2255719,
+"lon": 4.5111638,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"covered": "no",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Fortveld",
+"name:operator:De_Lijn": "Wijnegem Fortveld",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"ref:De_Lijn": "106043",
+"route_ref:De_Lijn": "34;37a;40;403;404",
+"shelter": "yes",
+"tactile_paving": "no",
+"wheelchair": "yes",
+"zone:De_Lijn": "08"
+}
+},
+{
+"type": "node",
+"id": 702791842,
+"lat": 51.3291164,
+"lon": 4.4963338,
+"tags": {
+"historic": "fort",
+"military": "bunker",
+"name": "Fort van Brasschaat",
+"wikidata": "Q2735808",
+"wikipedia": "nl:Fort van Brasschaat"
+}
+},
+{
+"type": "node",
+"id": 736703811,
+"lat": 51.1775793,
+"lon": 4.6185396,
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "no",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/84257",
+"historic": "fort",
+"name": "Fort van Broechem",
+"ref:OnroerendErfgoed": "84257",
+"wikidata": "Q2222861",
+"wikipedia": "nl:Fort van Broechem"
+}
+},
+{
+"type": "node",
+"id": 1636659282,
+"lat": 51.1741253,
+"lon": 4.4594559,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:city": "Mortsel",
+"addr:street": "Krijgsbaan",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/13624",
+"historic": "fort",
+"name": "Fort 4",
+"place": "locality",
+"ref:OnroerendErfgoed": "13624",
+"wikidata": "Q2762642",
+"wikimedia_commons": "File:Mortsel_Fort_IV.jpg",
+"wikipedia": "nl:Fort 4"
+}
+},
+{
+"type": "node",
+"id": 1958353043,
+"lat": 51.2255873,
+"lon": 4.5109532,
+"tags": {
+"name": "Fortveld",
+"public_transport": "stop_position",
+"railway": "tram_stop",
+"tram": "yes"
+}
+},
+{
+"type": "node",
+"id": 2201560070,
+"lat": 51.2252493,
+"lon": 4.5117696,
+"tags": {
+"name": "Fortveld",
+"public_transport": "stop_position",
+"railway": "tram_stop",
+"tram": "yes"
+}
+},
+{
+"type": "node",
+"id": 2201560076,
+"lat": 51.2252884,
+"lon": 4.5117229,
+"tags": {
+"name": "Fortveld",
+"public_transport": "stop_position",
+"railway": "tram_stop",
+"tram": "yes"
+}
+},
+{
+"type": "node",
+"id": 2351250916,
+"lat": 51.2620119,
+"lon": 4.5903081,
+"tags": {
+"description": "De oorspronkelijke gebouwen zijn bijna volledig vernietigd. Enkele restanten zijn zichtbaar.",
+"historic": "fort",
+"name": "Fort van 's-Gravenwezel",
+"ruins": "yes",
+"wikidata": "Q2429350"
+}
+},
+{
+"type": "node",
+"id": 2351260256,
+"lat": 51.3475417,
+"lon": 4.4260509,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:city": "Kapellen",
+"addr:street": "Oude Galgenstraat",
+"description": "Fort van Ertbrand",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/13390",
+"historic": "fort",
+"military": "bunker",
+"name": "Fort Ertbrand",
+"ref:OnroerendErfgoed": "13390"
+}
+},
+{
+"type": "node",
+"id": 2351276992,
+"lat": 51.1726587,
+"lon": 4.2289344,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"alt_name": "Fort Haasdonck",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/201044",
+"historic": "fort",
+"image": "http://commons.wikimedia.org/wiki/File:Fort_van_Haasdonk.jpg",
+"name": "Fort van Haasdonk",
+"ref:OnroerendErfgoed": "201044",
+"wikidata": "Q2867935",
+"wikimedia_commons": "Category:Fort Haasdonk",
+"wikipedia": "nl:Fort van Haasdonk"
+}
+},
+{
+"type": "node",
+"id": 2351276999,
+"lat": 51.1895206,
+"lon": 4.322811,
+"tags": {
+"historic": "fort",
+"name": "Fort Kruibeke"
+}
+},
+{
+"type": "node",
+"id": 2351277004,
+"lat": 51.2088022,
+"lon": 4.3075171,
+"tags": {
+"historic": "fort",
+"name": "Fort Zwijndrecht",
+"ruins": "no"
+}
+},
+{
+"type": "node",
+"id": 2351277011,
+"lat": 51.3209712,
+"lon": 4.4483112,
+"tags": {
+"historic": "fort",
+"name": "Redoute van Kapellen",
+"wikidata": "Q2252995",
+"wikipedia": "nl:Redoute van Kapellen"
+}
+},
+{
+"type": "node",
+"id": 2351281568,
+"lat": 51.0832363,
+"lon": 4.5668872,
+"tags": {
+"historic": "fort",
+"name": "Fort Koningshooikt",
+"wikidata": "Q2121491",
+"wikipedia": "nl:Fort van Koningshooikt"
+}
+},
+{
+"type": "node",
+"id": 2351281569,
+"lat": 51.0596042,
+"lon": 4.5138207,
+"tags": {
+"historic": "fort",
+"mapillary": "829482134646065",
+"name": "Fort Midzelen",
+"start_date": "1912"
+}
+},
+{
+"type": "node",
+"id": 2351282409,
+"lat": 51.0700402,
+"lon": 4.5362407,
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"access": "private",
+"addr:city": "Sint-Katelijne-Waver",
+"addr:street": "Bosbeekweg",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/200486",
+"historic": "fort",
+"name": "Schans van Bosbeek",
+"ref:OnroerendErfgoed": "200486"
+}
+},
+{
+"type": "node",
+"id": 2351282410,
+"lat": 51.0675884,
+"lon": 4.5308398,
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "private",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/200698",
+"historic": "fort",
+"name": "Schans Dorpveld",
+"ref:OnroerendErfgoed": "200698",
+"start_date": "1912"
+}
+},
+{
+"type": "node",
+"id": 2351288239,
+"lat": 51.1180589,
+"lon": 4.5978998,
+"tags": {
+"access": "permissive",
+"addr:housenumber": "24",
+"addr:street": "Fortweg",
+"historic": "fort",
+"name": "Fort Lier",
+"start_date": "1877"
+}
+},
+{
+"type": "node",
+"id": 2351317419,
+"lat": 51.0623156,
+"lon": 4.3150202,
+"tags": {
+"fortification_type": "sconce",
+"historic": "yes",
+"inscription": "Old site Schans Letterheide, now completly destroyed and the site has been cleared of debris of the old fortification.",
+"name": "Schans Letterheide",
+"old_name": "Schans Letterheide"
+}
+},
+{
+"type": "node",
+"id": 2596188365,
+"lat": 51.1902146,
+"lon": 4.4871437,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Schanslaan",
+"name:operator:De_Lijn": "Borsbeek Schanslaan",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"ref:De_Lijn": "108590",
+"route_ref:De_Lijn": "243",
+"shelter": "yes",
+"zone:De_Lijn": "01"
+}
+},
+{
+"type": "node",
+"id": 2596188366,
+"lat": 51.1905987,
+"lon": 4.4869326,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "no",
+"name": "Schanslaan",
+"name:operator:De_Lijn": "Borsbeek Schanslaan",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"ref:De_Lijn": "108585",
+"route_ref:De_Lijn": "243",
+"shelter": "no",
+"tactile_paving": "no",
+"zone:De_Lijn": "01"
+}
+},
+{
+"type": "node",
+"id": 2910393831,
+"lat": 51.0751219,
+"lon": 4.4920626,
+"tags": {
+"alt_name": "Spoorwegfort van Duffel",
+"historic": "fort",
+"name": "Fort van Duffel",
+"wikidata": "Q19839074",
+"wikipedia": "nl:Fort van Duffel"
+}
+},
+{
+"type": "node",
+"id": 4281797007,
+"lat": 51.1881313,
+"lon": 4.484362,
+"tags": {
+"board_type": "history",
+"check_date": "2024-07-26",
+"description": "tekst;kaart",
+"information": "board",
+"name": "Fortengordels rond Antwerpen: een nationaal reduit",
+"operator": "Provincie Antwerpen",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 4283952080,
+"lat": 51.1883921,
+"lon": 4.4811656,
+"tags": {
+"board_type": "nature",
+"information": "board",
+"name": "Fort van Borsbeek verdedigt de natuur",
+"operator": "Natuurpunt",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 5736922123,
+"lat": 51.0671754,
+"lon": 4.2849764,
+"tags": {
+"addr:city": "Liezele",
+"addr:housenumber": "2",
+"addr:postcode": "2870",
+"addr:street": "Fortbaan",
+"amenity": "cafe",
+"brewery": "Beersel;Chimay;Carslberg;Somersby;BOON;Westmalle;Moortgat;La Trappe",
+"check_date:opening_hours": "2023-08-18",
+"contact:facebook": "https://www.facebook.com/pages/category/Beer-Bar/Fortcaf%C3%A9-De-Batterie-2183929701853345/",
+"email": "info@fortcafe-debatterie.be",
+"indoor_seating": "yes",
+"level": "0;1",
+"name": "Fortcafé De 'Batterie'",
+"opening_hours": "Mo,We,Th 12:00-23:00; Fr,Sa 11:00-01:00, Su 12:00-23:00",
+"outdoor_seating": "yes",
+"payment:american_express": "yes",
+"payment:cash": "yes",
+"payment:contactless": "yes",
+"payment:diners_club": "yes",
+"payment:maestro": "yes",
+"payment:mastercard": "yes",
+"payment:visa": "yes",
+"smoking": "isolated",
+"website": "https://fortcafe-debatterie.be/",
+"wheelchair": "yes"
+}
+},
+{
+"type": "node",
+"id": 6710910569,
+"lat": 51.2197514,
+"lon": 4.4206048,
+"tags": {
+"name": "Fortunes nr 1",
+"shop": "greengrocer"
+}
+},
+{
+"type": "node",
+"id": 7321150240,
+"lat": 51.2002628,
+"lon": 4.4347434,
+"tags": {
+"name": "Fortino",
+"office": "yes"
+}
+},
+{
+"type": "node",
+"id": 7427401556,
+"lat": 51.2173936,
+"lon": 4.414433,
+"tags": {
+"check_date": "2023-11-11",
+"name": "Fortuna",
+"shop": "shoes"
+}
+},
+{
+"type": "node",
+"id": 8199176636,
+"lat": 51.2860963,
+"lon": 4.6091821,
+"tags": {
+"historic": "archaeological_site",
+"name": "Schans 'Het Kamp'",
+"note": "Vele structuren in het landschap herinneren ons aan de verschillende activiteiten die zich doorheen de geschiedenis in de Brechtse Heide hebben afgespeeld. Zo is er in het zuidelijke deel ‘Het Kamp’ met de bewaarde schans die teruggaat tot de aanwezigheid",
+"website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/135359"
+}
+},
+{
+"type": "node",
+"id": 10707215731,
+"lat": 51.2772956,
+"lon": 4.1398112,
+"tags": {
+"access": "private",
+"historic": "fort",
+"name": "Oud Fort Spinola"
+}
+},
+{
+"type": "node",
+"id": 10707283967,
+"lat": 51.2673209,
+"lon": 4.1128127,
+"tags": {
+"historic": "fort",
+"name": "Fort Bedmar"
+}
+},
+{
+"type": "node",
+"id": 11133786158,
+"lat": 51.2959364,
+"lon": 4.2857468,
+"tags": {
+"board_type": "welcome_sign",
+"information": "board",
+"language:nl": "yes",
+"name": "Fort Liefkenshoek",
+"subject:wikidata": "Q2789816",
+"support": "poles",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 11422506266,
+"lat": 51.0116183,
+"lon": 4.1241592,
+"tags": {
+"historic": "fort",
+"name": "Fort Rozenbroek"
+}
+},
+{
+"type": "node",
+"id": 11422531687,
+"lat": 51.0224555,
+"lon": 4.1372136,
+"tags": {
+"historic": "fort",
+"name": "Fort Ter Winningen"
+}
+},
+{
+"type": "node",
+"id": 12813788951,
+"lat": 51.1704572,
+"lon": 4.4323245,
+"tags": {
+"board_type": "history",
+"information": "board",
+"name": "Fortengordels rond Antwerpen - een nationaal reduit",
+"tourism": "information"
+}
+},
+{
+"type": "node",
+"id": 13196770476,
+"lat": 51.1640691,
+"lon": 4.1391722,
+"tags": {
+"amenity": "restaurant",
+"contact:facebook": "https://www.facebook.com/FortuneGardenSN/",
+"contact:phone": "+32 3 778 06 26",
+"contact:website": "https://www.fortunegarden.be/",
+"cuisine": "chinese",
+"name": "Fortune Garden",
+"takeaway": "yes"
+}
+},
+{
+"type": "node",
+"id": 13688216874,
+"lat": 51.2946043,
+"lon": 4.2853777,
+"tags": {
+"alt_name": "Belevingscentrum Liefkenshoek",
+"fee": "no",
+"name": "Fort Liefkenshoek",
+"opening_hours": "Mo,Tu off; Apr-Oct We-Fr,Sa,Su,PH 09:30-17:00; Nov-Mar We-Fr 09:30-14:00; Nov-Mar Sa,Su,PH 13:00-17:00; Dec 24,Dec 25,Dec 31,Jan 01 off",
+"tourism": "museum"
+}
+},
+{
+"type": "node",
+"id": 14125825646,
+"lat": 51.4017657,
+"lon": 4.2119033,
+"tags": {
+"amenity": "mobility_hub",
+"fixme": "Exact position",
+"highway": "bus_stop",
+"name": "Schansweg",
+"public_transport": "platform",
+"ref:IFOPT": "NL:Q:77670090"
+}
+},
+{
+"type": "way",
+"id": 4542372,
+"center": {
+"lat": 51.193965,
+"lon": 4.4732259
+},
+"tags": {
+"cycleway:left": "no",
+"cycleway:right": "separate",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fort III straat",
+"schoolstreet": "yes",
+"sidewalk": "both",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 5083269,
+"center": {
+"lat": 51.1996506,
+"lon": 4.4910672
+},
+"tags": {
+"created_by": "Potlatch 0.6",
+"highway": "residential",
+"lane_markings": "no",
+"lit": "yes",
+"name": "Fortbaan",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 5940066,
+"center": {
+"lat": 51.1100297,
+"lon": 4.422211
+},
+"tags": {
+"highway": "unclassified",
+"level": "0",
+"maxspeed": "50",
+"name": "Schanshoeveweg",
+"source:maxspeed": "BE:zone50"
+}
+},
+{
+"type": "way",
+"id": 7261705,
+"center": {
+"lat": 51.3866039,
+"lon": 4.2620533
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "60",
+"name": "Fortweg"
+}
+},
+{
+"type": "way",
+"id": 7261721,
+"center": {
+"lat": 51.4041811,
+"lon": 4.211268
+},
+"tags": {
+"highway": "tertiary",
+"maxspeed": "60",
+"name": "Schansweg"
+}
+},
+{
+"type": "way",
+"id": 7261872,
+"center": {
+"lat": 51.4015258,
+"lon": 4.211798
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "60",
+"name": "Schansweg",
+"operator": "Waterschap Scheldestromen"
+}
+},
+{
+"type": "way",
+"id": 7261875,
+"center": {
+"lat": 51.4010962,
+"lon": 4.2116886
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "60",
+"name": "Schansweg",
+"operator": "Waterschap Scheldestromen"
+}
+},
+{
+"type": "way",
+"id": 8513389,
+"center": {
+"lat": 51.1739867,
+"lon": 4.4562995
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortstraat",
+"parking:left": "no",
+"parking:right": "street_side",
+"parking:right:orientation": "parallel",
+"sidewalk": "right",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 13784942,
+"center": {
+"lat": 51.0657946,
+"lon": 4.5092631
+},
+"tags": {
+"highway": "tertiary",
+"maxspeed": "50",
+"name": "Fortsesteenweg",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 15563260,
+"center": {
+"lat": 51.1910392,
+"lon": 4.4892863
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"lane_markings": "yes",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight": "3.5",
+"name": "Schanslaan",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 17269312,
+"center": {
+"lat": 51.1862861,
+"lon": 4.4847243
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "path",
+"motor_vehicle": "no",
+"name": "Fortstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 17417806,
+"center": {
+"lat": 51.163719,
+"lon": 4.4003741
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"name": "Fort VI-straat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 18915236,
+"center": {
+"lat": 51.2147784,
+"lon": 4.3934282
+},
+"tags": {
+"cycleway:both": "no",
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortuinstraat",
+"oneway": "yes",
+"oneway:bicycle": "no",
+"parking:both": "lane",
+"parking:both:orientation": "parallel",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 18948002,
+"center": {
+"lat": 51.1622106,
+"lon": 4.406567
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fort VI-straat"
+}
+},
+{
+"type": "way",
+"id": 19733353,
+"center": {
+"lat": 51.194763,
+"lon": 4.4927111
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"lane_markings": "yes",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight": "3.5",
+"name": "Schanslaan",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 19733361,
+"center": {
+"lat": 51.1924188,
+"lon": 4.4913128
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"maxspeed": "50",
+"name": "Schanslaan"
+}
+},
+{
+"type": "way",
+"id": 19733547,
+"center": {
+"lat": 51.1993351,
+"lon": 4.4936345
+},
+"tags": {
+"bicycle": "yes",
+"highway": "residential",
+"lit": "yes",
+"name": "Fortbaan",
+"note": "geen grond fiest=zijpad te gebruiken: bewoners en bezoekers"
+}
+},
+{
+"type": "way",
+"id": 19801069,
+"center": {
+"lat": 51.2008836,
+"lon": 4.4975099
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 20155900,
+"center": {
+"lat": 51.0206977,
+"lon": 4.4655388
+},
+"tags": {
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortuinstraat",
+"sidewalk": "both",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 20156401,
+"center": {
+"lat": 51.0186367,
+"lon": 4.4664577
+},
+"tags": {
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortuinstraat",
+"sidewalk": "both"
+}
+},
+{
+"type": "way",
+"id": 20476477,
+"center": {
+"lat": 51.2034187,
+"lon": 4.4985482
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:source:": "BE:F111",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 20662718,
+"center": {
+"lat": 51.1886427,
+"lon": 4.4775894
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 22959244,
+"center": {
+"lat": 51.2279579,
+"lon": 4.5126643
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortveldstraat",
+"sidewalk": "both",
+"source:maxspeed": "BE:zone30",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 23165860,
+"center": {
+"lat": 51.2089616,
+"lon": 4.3014471
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "50",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 23165868,
+"center": {
+"lat": 51.2061987,
+"lon": 4.3072884
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 23172670,
+"center": {
+"lat": 51.1648603,
+"lon": 4.3536382
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"name": "Schansstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 23172926,
+"center": {
+"lat": 51.1642146,
+"lon": 4.3875447
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"name": "Schansweg"
+}
+},
+{
+"type": "way",
+"id": 23172927,
+"center": {
+"lat": 51.1641018,
+"lon": 4.387592
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"name": "Schansweg"
+}
+},
+{
+"type": "way",
+"id": 23173212,
+"center": {
+"lat": 51.1605469,
+"lon": 4.404125
+},
+"tags": {
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"name": "Fort VI-straat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 23173334,
+"center": {
+"lat": 51.1630566,
+"lon": 4.4014023
+},
+"tags": {
+"highway": "residential",
+"name": "Fort VI-straat",
+"sidewalk": "left",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 23188822,
+"center": {
+"lat": 51.1712444,
+"lon": 4.4330331
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"maxweight": "5.5",
+"name": "Fort V-straat",
+"name:etymology:wikidata": "Q2788911",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 23284472,
+"center": {
+"lat": 51.1681773,
+"lon": 4.3792364
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fort 7-straat",
+"sidewalk": "both",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 23284482,
+"center": {
+"lat": 51.1686585,
+"lon": 4.3806227
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fort 7-straat",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 23388502,
+"center": {
+"lat": 51.260283,
+"lon": 4.4620391
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fortsteenweg",
+"surface": "paving_stones",
+"zone:maxspeed": "BE:30"
+}
+},
+{
+"type": "way",
+"id": 23388516,
+"center": {
+"lat": 51.2608707,
+"lon": 4.4558874
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fortsteenweg",
+"zone:maxspeed": "BE:30"
+}
+},
+{
+"type": "way",
+"id": 23388518,
+"center": {
+"lat": 51.2612692,
+"lon": 4.4545226
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fortsteenweg"
+}
+},
+{
+"type": "way",
+"id": 23535178,
+"center": {
+"lat": 51.3052551,
+"lon": 4.5127462
+},
+"tags": {
+"highway": "residential",
+"name": "Fortsebaan"
+}
+},
+{
+"type": "way",
+"id": 23583626,
+"center": {
+"lat": 51.204579,
+"lon": 4.4880164
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 23583629,
+"center": {
+"lat": 51.2036115,
+"lon": 4.4896236
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 23583648,
+"center": {
+"lat": 51.2047346,
+"lon": 4.4919205
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fortbaan",
+"sidewalk": "right",
+"source:maxspeed": "BE-VLG:urban",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 23583709,
+"center": {
+"lat": 51.1995537,
+"lon": 4.4908893
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 23583769,
+"center": {
+"lat": 51.1993324,
+"lon": 4.4988527
+},
+"tags": {
+"landuse": "industrial",
+"name": "Fortbaan"
+}
+},
+{
+"type": "way",
+"id": 23586866,
+"center": {
+"lat": 51.2432082,
+"lon": 4.6003991
+},
+"tags": {
+"bicycle": "yes",
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Schanslaan",
+"name:etymology:wikidata": "Q91203",
+"surface": "compacted"
+}
+},
+{
+"type": "way",
+"id": 23586873,
+"center": {
+"lat": 51.2448296,
+"lon": 4.5980473
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Schanslaan",
+"name:etymology:wikidata": "Q91203",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 23586942,
+"center": {
+"lat": 51.2448553,
+"lon": 4.5989725
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "50",
+"name": "Schanslaan",
+"name:etymology:wikidata": "Q91203"
+}
+},
+{
+"type": "way",
+"id": 23588921,
+"center": {
+"lat": 51.2247576,
+"lon": 4.6145133
+},
+"tags": {
+"landuse": "forest",
+"name": "Fort van Oelegem"
+}
+},
+{
+"type": "way",
+"id": 24966412,
+"center": {
+"lat": 51.2137631,
+"lon": 4.324597
+},
+"tags": {
+"cyclestreet": "yes",
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortlaan",
+"overtaking:motor_vehicle": "no"
+}
+},
+{
+"type": "way",
+"id": 25089040,
+"center": {
+"lat": 51.1182638,
+"lon": 4.5877631
+},
+"tags": {
+"highway": "unclassified",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Fortweg",
+"sidewalk": "no",
+"source:maxspeed": "BE:zone50",
+"surface": "cobblestone",
+"zone:traffic": "BE-VLG:rural"
+}
+},
+{
+"type": "way",
+"id": 25212553,
+"center": {
+"lat": 51.2889715,
+"lon": 4.1675138
+},
+"tags": {
+"highway": "residential",
+"name": "Fort Verboomstraat"
+}
+},
+{
+"type": "way",
+"id": 25274996,
+"center": {
+"lat": 51.264251,
+"lon": 4.2779486
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fort de Perelweg",
+"source:maxspeed": "BE:zone50"
+}
+},
+{
+"type": "way",
+"id": 25275000,
+"center": {
+"lat": 51.2652954,
+"lon": 4.284937
+},
+"tags": {
+"access": "destination",
+"highway": "unclassified",
+"name": "Fort de Perelweg"
+}
+},
+{
+"type": "way",
+"id": 25566889,
+"center": {
+"lat": 51.1498495,
+"lon": 4.6225052
+},
+"tags": {
+"highway": "residential",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 25916353,
+"center": {
+"lat": 51.204041,
+"lon": 4.4890432
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 25916398,
+"center": {
+"lat": 51.2025205,
+"lon": 4.4902166
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 25916463,
+"center": {
+"lat": 51.2053923,
+"lon": 4.4964648
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:source:": "BE:F111",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 25916467,
+"center": {
+"lat": 51.2047682,
+"lon": 4.4979599
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:source:": "BE:F111",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 26317799,
+"center": {
+"lat": 51.1757307,
+"lon": 4.4572331
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"name": "Fortstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 26549941,
+"center": {
+"lat": 51.0700972,
+"lon": 4.5079004
+},
+"tags": {
+"cycleway": "shared_lane",
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fortsesteenweg",
+"oneway:bicycle": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 26976616,
+"center": {
+"lat": 51.1652006,
+"lon": 4.3484322
+},
+"tags": {
+"landcover": "trees",
+"leisure": "park",
+"name": "Fort 8"
+}
+},
+{
+"type": "way",
+"id": 26976730,
+"center": {
+"lat": 51.1625547,
+"lon": 4.3467417
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "cycleway",
+"name": "Schansstraat",
+"surface": "unpaved"
+}
+},
+{
+"type": "way",
+"id": 26977748,
+"center": {
+"lat": 51.1665552,
+"lon": 4.3451679
+},
+"tags": {
+"highway": "unclassified",
+"maxweight": "5",
+"maxweight:conditional": "none @ destination",
+"name": "Schansstraat"
+}
+},
+{
+"type": "way",
+"id": 26977825,
+"center": {
+"lat": 51.1674839,
+"lon": 4.3495511
+},
+"tags": {
+"highway": "unclassified",
+"name": "Schansstraat",
+"oneway": "yes",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 26977833,
+"center": {
+"lat": 51.1675721,
+"lon": 4.3497394
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Schansstraat",
+"oneway": "yes",
+"source:maxspeed": "BE-VLG:urban",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 26977984,
+"center": {
+"lat": 51.1679393,
+"lon": 4.3483523
+},
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"maxweight": "5",
+"maxweight:conditional": "none @ destination",
+"name": "Schansstraat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 27225427,
+"center": {
+"lat": 51.1293662,
+"lon": 4.3308417
+},
+"tags": {
+"cycleway:left": "no",
+"cycleway:right": "no",
+"highway": "unclassified",
+"lit": "no",
+"maxspeed": "30",
+"name": "Fort",
+"surface": "asphalt",
+"width": "8.75m"
+}
+},
+{
+"type": "way",
+"id": 27413422,
+"center": {
+"lat": 51.2623506,
+"lon": 4.4543854
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "path",
+"motorcar": "no",
+"motorcycle": "no",
+"name": "Fortpad",
+"note": "gemeenteraad 22-10-2007 jaarnummer 2142",
+"surface": "compacted"
+}
+},
+{
+"type": "way",
+"id": 27564828,
+"center": {
+"lat": 51.2142247,
+"lon": 4.3293678
+},
+"tags": {
+"highway": "residential",
+"name": "Fortlaan"
+}
+},
+{
+"type": "way",
+"id": 28202672,
+"center": {
+"lat": 51.3076563,
+"lon": 4.5123252
+},
+"tags": {
+"created_by": "Potlatch 0.10f",
+"highway": "residential",
+"name": "Fortsebaan"
+}
+},
+{
+"type": "way",
+"id": 29498458,
+"center": {
+"lat": 51.1507814,
+"lon": 4.6265151
+},
+"tags": {
+"bicycle": "no",
+"bridge": "yes",
+"highway": "service",
+"name": "Fortweg"
+}
+},
+{
+"type": "way",
+"id": 30145502,
+"center": {
+"lat": 51.0455238,
+"lon": 4.4427793
+},
+"tags": {
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"name": "Schansveld",
+"parking:both": "lane",
+"parking:both:fee": "no",
+"parking:both:orientation": "parallel",
+"sidewalk": "both",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 31055933,
+"center": {
+"lat": 51.2868964,
+"lon": 4.4379271
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortuinstraat",
+"oneway": "yes",
+"oneway:bicycle": "no",
+"zone:maxspeed": "BE:30"
+}
+},
+{
+"type": "way",
+"id": 31308959,
+"center": {
+"lat": 51.2408331,
+"lon": 4.6041406
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "track",
+"horse": "no",
+"horse:conditional": "yes @ permit",
+"lit": "no",
+"name": "Schanslaan",
+"surface": "compacted",
+"tracktype": "grade3",
+"vehicle": "no",
+"vehicle:conditional": "yes @ permit"
+}
+},
+{
+"type": "way",
+"id": 31309422,
+"center": {
+"lat": 51.2639899,
+"lon": 4.5704918
+},
+"tags": {
+"cycleway": "track",
+"cycleway:surface": "gravel",
+"highway": "tertiary",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"maxweight": "5",
+"maxweight:bus": "none",
+"maxweight:conditional": "none @ (destination); none @ permit",
+"maxweight:tourist_bus": "none",
+"name": "Fortsteenweg",
+"name:etymology:wikidata": "Q2429350",
+"overtaking": "no",
+"shoulder": "no",
+"sidewalk": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 32264520,
+"center": {
+"lat": 51.3200961,
+"lon": 4.4368107
+},
+"tags": {
+"cycleway": "shared_lane",
+"highway": "tertiary",
+"maxspeed": "50",
+"maxspeed:default": "BE-VLG:urban",
+"name": "Fortsteenweg",
+"oneway": "yes"
+}
+},
+{
+"type": "way",
+"id": 32264571,
+"center": {
+"lat": 51.3202515,
+"lon": 4.4369827
+},
+"tags": {
+"cycleway": "shared_lane",
+"highway": "tertiary",
+"lanes": "2",
+"name": "Fortsteenweg",
+"oneway": "yes",
+"turn:lanes": "left|right"
+}
+},
+{
+"type": "way",
+"id": 32264575,
+"center": {
+"lat": 51.320013,
+"lon": 4.4436859
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortsteenweg"
+}
+},
+{
+"type": "way",
+"id": 33655342,
+"center": {
+"lat": 51.4008582,
+"lon": 4.211631
+},
+"tags": {
+"foot": "yes",
+"highway": "unclassified",
+"maxspeed": "60",
+"name": "Schansweg",
+"operator": "Waterschap Scheldestromen"
+}
+},
+{
+"type": "way",
+"id": 34999473,
+"center": {
+"lat": 51.2376425,
+"lon": 4.6063106
+},
+"tags": {
+"bicycle": "yes",
+"highway": "track",
+"horse": "no",
+"horse:conditional": "yes @ permit",
+"lit": "no",
+"name": "Schanslaan",
+"name:etymology:wikidata": "Q91203",
+"surface": "compacted",
+"tracktype": "grade3",
+"vehicle": "no",
+"vehicle:conditional": "yes @ permit"
+}
+},
+{
+"type": "way",
+"id": 38208714,
+"center": {
+"lat": 51.0682982,
+"lon": 4.2823486
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899",
+"surface": "concrete"
+}
+},
+{
+"type": "way",
+"id": 40918744,
+"center": {
+"lat": 51.1736167,
+"lon": 4.409809
+},
+"tags": {
+"highway": "path",
+"name": "Fortenlijn",
+"proposed:name": "Fortenlijn",
+"smoothness": "intermediate",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 40982173,
+"center": {
+"lat": 51.1644806,
+"lon": 4.3538132
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"lit": "yes",
+"name": "Schansstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 41332811,
+"center": {
+"lat": 51.0596403,
+"lon": 4.5139038
+},
+"tags": {
+"access": "private",
+"highway": "unclassified",
+"name": "Fort"
+}
+},
+{
+"type": "way",
+"id": 49065256,
+"center": {
+"lat": 51.2844111,
+"lon": 4.4526774
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 51269900,
+"center": {
+"lat": 51.2800356,
+"lon": 4.5186994
+},
+"tags": {
+"access": "destination",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortbaan"
+}
+},
+{
+"type": "way",
+"id": 51270624,
+"center": {
+"lat": 51.2865118,
+"lon": 4.5298165
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "private",
+"addr:city": "Schoten",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/14325",
+"historic": "fort",
+"landuse": "military",
+"name": "Fort van Schoten",
+"ref:OnroerendErfgoed": "14325",
+"start_date": "1885",
+"wikidata": "Q42309540",
+"wikipedia": "nl:Fort van Schoten"
+}
+},
+{
+"type": "way",
+"id": 56081981,
+"center": {
+"lat": 51.2262051,
+"lon": 4.5133232
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortveldstraat",
+"oneway": "yes",
+"sidewalk": "right",
+"source:maxspeed": "BE:zone30",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 56081988,
+"center": {
+"lat": 51.2262188,
+"lon": 4.5134092
+},
+"tags": {
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortveldstraat",
+"oneway": "yes",
+"sidewalk": "right",
+"source:maxspeed": "BE:zone30",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 56135822,
+"center": {
+"lat": 51.2256587,
+"lon": 4.501183
+},
+"tags": {
+"access": "agricultural",
+"name": "Fortvlakte",
+"natural": "grassland",
+"wikipedia": "nl:Fort 1"
+}
+},
+{
+"type": "way",
+"id": 63615965,
+"center": {
+"lat": 51.0566761,
+"lon": 4.3481064
+},
+"tags": {
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"name": "Fortlaan",
+"noexit": "yes",
+"sidewalk": "no"
+}
+},
+{
+"type": "way",
+"id": 68089236,
+"center": {
+"lat": 51.1729467,
+"lon": 4.4343163
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fort V-straat",
+"name:etymology:wikidata": "Q2788911",
+"oneway": "no",
+"parking:left": "no",
+"parking:right": "on_kerb",
+"parking:right:orientation": "parallel",
+"sidewalk": "both",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 68321688,
+"center": {
+"lat": 51.1500659,
+"lon": 4.6208851
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 68321689,
+"center": {
+"lat": 51.15045,
+"lon": 4.6201099
+},
+"tags": {
+"highway": "service",
+"name": "Fortstraat",
+"service": "driveway"
+}
+},
+{
+"type": "way",
+"id": 71158240,
+"center": {
+"lat": 51.205645,
+"lon": 4.4953273
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:source:": "BE:F111",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"sidewalk:both": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 71158241,
+"center": {
+"lat": 51.2057535,
+"lon": 4.4944783
+},
+"tags": {
+"bicycle": "designated",
+"cyclestreet": "yes",
+"highway": "residential",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:source:": "BE:F111",
+"name": "Fortbaan",
+"oneway": "no",
+"overtaking:motor_vehicle": "no",
+"sidewalk:both": "no",
+"surface": "asphalt",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 72471543,
+"center": {
+"lat": 51.2054328,
+"lon": 4.4957775
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "yes",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 72471680,
+"center": {
+"lat": 51.2059063,
+"lon": 4.497465
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 72609302,
+"center": {
+"lat": 51.2037247,
+"lon": 4.4897476
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fortbaan",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 73859244,
+"center": {
+"lat": 51.3055749,
+"lon": 4.5082056
+},
+"tags": {
+"highway": "residential",
+"name": "Schansstraat"
+}
+},
+{
+"type": "way",
+"id": 82419328,
+"center": {
+"lat": 51.00479,
+"lon": 4.1225468
+},
+"tags": {
+"highway": "track",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1",
+"surface": "gravel",
+"tracktype": "grade3",
+"vicinal_ref": "Wegel nr. 346"
+}
+},
+{
+"type": "way",
+"id": 82419491,
+"center": {
+"lat": 51.0060007,
+"lon": 4.1214018
+},
+"tags": {
+"highway": "track",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1",
+"surface": "dirt",
+"tracktype": "grade4",
+"vicinal_ref": "Wegel nr. 346"
+}
+},
+{
+"type": "way",
+"id": 82487870,
+"center": {
+"lat": 51.0064422,
+"lon": 4.1210098
+},
+"tags": {
+"highway": "path",
+"lit": "no",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1",
+"surface": "dirt",
+"tracktype": "grade4",
+"vicinal_ref": "Wegel nr. 346"
+}
+},
+{
+"type": "way",
+"id": 82504030,
+"center": {
+"lat": 51.0113823,
+"lon": 4.1199442
+},
+"tags": {
+"highway": "residential",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 93460358,
+"center": {
+"lat": 51.0079147,
+"lon": 4.1306161
+},
+"tags": {
+"crossing:markings": "zebra",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 96800727,
+"center": {
+"lat": 51.0994899,
+"lon": 4.5808435
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/85618",
+"historic": "fort",
+"name": "Schans Tallaart",
+"ref:OnroerendErfgoed": "85618"
+}
+},
+{
+"type": "way",
+"id": 98663542,
+"center": {
+"lat": 51.0594983,
+"lon": 4.5137927
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"addr:street": "Vestinglaan",
+"building": "bunker",
+"description": "betonnen pantserfort uit de buitenste fortengordel van de vesting Antwerpen, gebouwd tussen 1902-1914",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/215448",
+"historic": "yes",
+"layer": "-1",
+"name": "Fort van Sint-Katelijne-Waver",
+"ref:OnroerendErfgoed": "215448",
+"start_date": "1902",
+"wikimedia_commons": "File:Sint-Katelijne-Waver Vestinglaan zonder nummer - 268573 - onroerenderfgoed.jpg"
+}
+},
+{
+"type": "way",
+"id": 99552003,
+"center": {
+"lat": 51.0699295,
+"lon": 4.2815634
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899"
+}
+},
+{
+"type": "way",
+"id": 99552006,
+"center": {
+"lat": 51.0689763,
+"lon": 4.2810702
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899"
+}
+},
+{
+"type": "way",
+"id": 108217379,
+"center": {
+"lat": 51.0660475,
+"lon": 4.286904
+},
+"tags": {
+"foot": "yes",
+"highway": "cycleway",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899",
+"surface": "compacted"
+}
+},
+{
+"type": "way",
+"id": 115913930,
+"center": {
+"lat": 51.3436433,
+"lon": 4.388414
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:city": "Stabroek",
+"addr:street": "Hoogeind",
+"boundary": "protected_area",
+"description": "Schans van Smoutakker",
+"designation": "Nature Reserve",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/14209",
+"historic": "fort",
+"name": "Schans van Smoutakker",
+"ref:OnroerendErfgoed": "14209",
+"source": "Natuurpunt",
+"was:military": "bunker",
+"wikipedia": "nl:Schans van Smoutakker"
+}
+},
+{
+"type": "way",
+"id": 118268207,
+"center": {
+"lat": 51.0668387,
+"lon": 4.2849472
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"addr:city": "Puurs-Sint-Amands",
+"addr:housenumber": "2",
+"addr:postcode": "2870",
+"addr:street": "Fortbaan",
+"building": "yes",
+"fee": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/2283",
+"historic": "fort",
+"museum": "history",
+"name": "Fort van Liezele",
+"opening_hours": "Tu off; We-Mo 10:00-17:00",
+"ref:OnroerendErfgoed": "2283",
+"start_date": "1906..1914",
+"tourism": "museum",
+"website": "https://www.fortliezele.be/",
+"wikidata": "Q2439899",
+"wikimedia_commons": "File:Fort_van_Liezele_-_Ingang_rechts.jpg",
+"wikipedia": "nl:Fort van Liezele"
+}
+},
+{
+"type": "way",
+"id": 123155021,
+"center": {
+"lat": 51.2625582,
+"lon": 4.5790564
+},
+"tags": {
+"cycleway:buffer": "1.5",
+"cycleway:right": "track",
+"cycleway:right:oneway": "no",
+"cycleway:right:surface": "paving_stones",
+"cycleway:width": "1.40",
+"highway": "tertiary",
+"lanes": "2",
+"maxspeed": "50",
+"maxweight": "5",
+"maxweight:bus": "none",
+"maxweight:conditional": "none @ (destination); none @ (permit)",
+"maxweight:tourist_bus": "none",
+"name": "Fortsteenweg",
+"name:etymology:wikidata": "Q2429350",
+"overtaking": "no",
+"sidewalk": "no",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 126861291,
+"center": {
+"lat": 51.150621,
+"lon": 4.6273842
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"alt_name": "Fort Kessel",
+"building": "bunker",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/3093",
+"historic": "fort",
+"image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fort_van_Kessel_02.JPG",
+"location": "overground",
+"military": "bunker",
+"name": "Fort van Kessel",
+"ref:OnroerendErfgoed": "3093",
+"website": "https://www.fortvankessel.be",
+"wikidata": "Q2728025",
+"wikimedia_commons": "Category:Fort van Kessel",
+"wikipedia": "nl:Fort van Kessel"
+}
+},
+{
+"type": "way",
+"id": 131078867,
+"center": {
+"lat": 51.2609942,
+"lon": 4.5865508
+},
+"tags": {
+"cycleway:buffer": "1.5",
+"cycleway:right": "track",
+"cycleway:right:surface": "concrete",
+"cycleway:width": "1.40",
+"highway": "tertiary",
+"lanes": "2",
+"maxspeed": "50",
+"maxweight": "5",
+"maxweight:bus": "none",
+"maxweight:conditional": "none @ (destination); none @ (permit)",
+"maxweight:tourist_bus": "none",
+"name": "Fortsteenweg",
+"name:etymology:wikidata": "Q2429350",
+"oneway": "no",
+"overtaking": "no",
+"sidewalk": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 133858138,
+"center": {
+"lat": 51.0678356,
+"lon": 4.2842485
+},
+"tags": {
+"highway": "unclassified",
+"lane_markings": "no",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899",
+"surface": "concrete"
+}
+},
+{
+"type": "way",
+"id": 134203965,
+"center": {
+"lat": 51.0742751,
+"lon": 4.263008
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"addr:housenumber": "18",
+"addr:street": "Scheeveld",
+"alt_name": "Redoute Puurs",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/200451",
+"historic": "fort",
+"name": "Sint-Pietersburcht",
+"old_name": "Schans Puurs",
+"ref:OnroerendErfgoed": "200451",
+"start_date": "1912"
+}
+},
+{
+"type": "way",
+"id": 138123837,
+"center": {
+"lat": 51.1973182,
+"lon": 4.4940419
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"maxspeed": "50",
+"maxweight": "5.5",
+"name": "Schanslaan"
+}
+},
+{
+"type": "way",
+"id": 143397449,
+"center": {
+"lat": 51.2695033,
+"lon": 4.1144218
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "30",
+"name": "Fort Bedmarstraat"
+}
+},
+{
+"type": "way",
+"id": 145680911,
+"center": {
+"lat": 51.1271895,
+"lon": 4.2558542
+},
+"tags": {
+"access": "yes",
+"historic": "fort",
+"landuse": "forest",
+"leisure": "nature_reserve",
+"name": "Fort van Steendorp",
+"wikidata": "Q2443453",
+"wikipedia": "nl:Fort van Steendorp"
+}
+},
+{
+"type": "way",
+"id": 145824118,
+"center": {
+"lat": 51.1228268,
+"lon": 4.1014762
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Fortenstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 145824119,
+"center": {
+"lat": 51.1232851,
+"lon": 4.1067767
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Fortenstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 145997137,
+"center": {
+"lat": 51.1236895,
+"lon": 4.1124502
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Fortenstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 152246569,
+"center": {
+"lat": 51.2642581,
+"lon": 4.1131464
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "30",
+"name": "Fort Bedmarstraat"
+}
+},
+{
+"type": "way",
+"id": 159815133,
+"center": {
+"lat": 51.2136195,
+"lon": 4.3204152
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortlaan"
+}
+},
+{
+"type": "way",
+"id": 161767206,
+"center": {
+"lat": 51.2900896,
+"lon": 4.1676422
+},
+"tags": {
+"highway": "residential",
+"name": "Fort Verboomstraat"
+}
+},
+{
+"type": "way",
+"id": 167628287,
+"center": {
+"lat": 51.2531505,
+"lon": 4.2968594
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "private",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/14698",
+"historic": "fort",
+"name": "Fort Sint-Marie",
+"ref:OnroerendErfgoed": "14698",
+"start_date": "1865",
+"website": "https://www.fortengordels.be/forten/fort-sint-marie",
+"wikidata": "Q66085790",
+"wikipedia": "nl:Fort Sint-Marie"
+}
+},
+{
+"type": "way",
+"id": 188197077,
+"center": {
+"lat": 51.0068312,
+"lon": 4.1210084
+},
+"tags": {
+"highway": "path",
+"lit": "no",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1",
+"surface": "dirt"
+}
+},
+{
+"type": "way",
+"id": 188925099,
+"center": {
+"lat": 51.1506479,
+"lon": 4.6254165
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"name": "Fortstraat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 190587391,
+"center": {
+"lat": 51.1508152,
+"lon": 4.6262559
+},
+"tags": {
+"bicycle": "no",
+"highway": "residential",
+"name": "Fortweg"
+}
+},
+{
+"type": "way",
+"id": 201965801,
+"center": {
+"lat": 51.2664732,
+"lon": 4.1185669
+},
+"tags": {
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"lit": "no",
+"maxspeed": "50",
+"name": "Fortstraat",
+"oneway": "no",
+"sidewalk": "no",
+"smoothness": "intermediate",
+"source:maxspeed": "sign",
+"surface": "concrete"
+}
+},
+{
+"type": "way",
+"id": 206848412,
+"center": {
+"lat": 51.1185529,
+"lon": 4.5971352
+},
+"tags": {
+"access": "private",
+"highway": "service",
+"name": "Fortweg",
+"oneway": "no"
+}
+},
+{
+"type": "way",
+"id": 206848413,
+"center": {
+"lat": 51.1187499,
+"lon": 4.5940173
+},
+"tags": {
+"highway": "unclassified",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Fortweg",
+"sidewalk": "no",
+"source:maxspeed": "BE:zone50",
+"surface": "cobblestone",
+"zone:traffic": "BE-VLG:rural"
+}
+},
+{
+"type": "way",
+"id": 209816202,
+"center": {
+"lat": 51.083026,
+"lon": 4.5673631
+},
+"tags": {
+"cycling": "cyclo-cross",
+"landuse": "recreation_ground",
+"leisure": "sports_centre;track",
+"name": "Fort Knox Playground",
+"sport": "airsoft;motocross;cycling"
+}
+},
+{
+"type": "way",
+"id": 224134327,
+"center": {
+"lat": 51.2421293,
+"lon": 4.6024429
+},
+"tags": {
+"bicycle": "yes",
+"highway": "track",
+"horse": "no",
+"horse:conditional": "yes @ permit",
+"lit": "no",
+"name": "Schanslaan",
+"name:etymology:wikidata": "Q91203",
+"smoothness": "good",
+"surface": "compacted",
+"tracktype": "grade3",
+"vehicle": "no",
+"vehicle:conditional": "yes @ permit"
+}
+},
+{
+"type": "way",
+"id": 238869964,
+"center": {
+"lat": 51.2050382,
+"lon": 4.3117837
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 244471566,
+"center": {
+"lat": 51.2720205,
+"lon": 4.5603271
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:city": "'s Gravenwezel",
+"addr:housenumber": "57",
+"addr:postcode": "2970",
+"addr:street": "Moerstraat",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/200807",
+"historic": "fort",
+"name": "Schans d'Oudaen",
+"ref:OnroerendErfgoed": "200807",
+"source": "local knowledge"
+}
+},
+{
+"type": "way",
+"id": 249359017,
+"center": {
+"lat": 51.2764086,
+"lon": 4.5206171
+},
+"tags": {
+"access": "destination",
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortbaan"
+}
+},
+{
+"type": "way",
+"id": 268535720,
+"center": {
+"lat": 51.1828173,
+"lon": 4.4742609
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 268535721,
+"center": {
+"lat": 51.1879237,
+"lon": 4.475952
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 281755693,
+"center": {
+"lat": 51.0069578,
+"lon": 4.1212637
+},
+"tags": {
+"highway": "path",
+"lit": "no",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1"
+}
+},
+{
+"type": "way",
+"id": 332708060,
+"center": {
+"lat": 51.1568314,
+"lon": 4.3416117
+},
+"tags": {
+"building": "bunker",
+"landuse": "military",
+"military": "bunker",
+"name": "Schans 18",
+"note": "deze schans is (amper) zichtbaar op http://www.fortengordels.be/forten , nadat u de satellietfoto op 'perspectief' stelt en tweemaal 90graden draaide."
+}
+},
+{
+"type": "way",
+"id": 332709629,
+"center": {
+"lat": 51.1572812,
+"lon": 4.3477358
+},
+"tags": {
+"building": "yes",
+"military": "bunker",
+"name": "Schans 17"
+}
+},
+{
+"type": "way",
+"id": 332822147,
+"center": {
+"lat": 51.1576051,
+"lon": 4.3547158
+},
+"tags": {
+"building": "yes",
+"historic": "ruins",
+"military": "bunker",
+"name": "Schans 16"
+}
+},
+{
+"type": "way",
+"id": 332850216,
+"center": {
+"lat": 51.1662145,
+"lon": 4.422781
+},
+"tags": {
+"building": "yes",
+"building_1": "garage",
+"military": "bunker",
+"name": "Schans 10"
+}
+},
+{
+"type": "way",
+"id": 332851525,
+"center": {
+"lat": 51.1901261,
+"lon": 4.4887715
+},
+"tags": {
+"building": "yes",
+"building_1": "garage",
+"name": "Schans 3"
+}
+},
+{
+"type": "way",
+"id": 332851674,
+"center": {
+"lat": 51.1928395,
+"lon": 4.4924058
+},
+"tags": {
+"building": "yes",
+"name": "Schans 2"
+}
+},
+{
+"type": "way",
+"id": 365035524,
+"center": {
+"lat": 51.2666931,
+"lon": 4.2912465
+},
+"tags": {
+"access": "no",
+"highway": "service",
+"name": "Fort de Perelweg"
+}
+},
+{
+"type": "way",
+"id": 375004385,
+"center": {
+"lat": 51.3077096,
+"lon": 4.5094446
+},
+"tags": {
+"addr:city": "Brasschaat",
+"addr:housenumber": "18",
+"addr:postcode": "2930",
+"addr:street": "Pauwelslei",
+"building": "house",
+"historic": "castle",
+"name": "Schans Drijhoek",
+"website": "https://www.fortengordels.be/forten/schans-drijhoek"
+}
+},
+{
+"type": "way",
+"id": 387161670,
+"center": {
+"lat": 51.1867802,
+"lon": 4.4787756
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:housenumber": "2A",
+"addr:street": "Frans Beirenslaan",
+"building": "yes",
+"description": "Fort 3",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/200542",
+"name": "Fort 3",
+"place": "locality",
+"ref:OnroerendErfgoed": "200542",
+"wikidata": "Q2365592",
+"wikimedia_commons": "File:Fort_-III_Borsbeek.JPG",
+"wikipedia": "nl:Fort 3"
+}
+},
+{
+"type": "way",
+"id": 407472643,
+"center": {
+"lat": 51.2010006,
+"lon": 4.4910254
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "sett"
+}
+},
+{
+"type": "way",
+"id": 408027839,
+"center": {
+"lat": 51.30487,
+"lon": 4.2901867
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/87624",
+"historic": "fort",
+"image": "http://www.flickr.com/photos/erfgoed/3987006267/",
+"int_name": "Lillo",
+"old_name": "Fort Lilloo",
+"ref:OnroerendErfgoed": "87624",
+"url": "http://www.lillo-fort.be/",
+"wikidata": "Q2599360",
+"wikipedia": "nl:Fort Lillo"
+}
+},
+{
+"type": "way",
+"id": 426554742,
+"center": {
+"lat": 51.1620572,
+"lon": 4.4029379
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fort VI-straat",
+"sidewalk": "no"
+}
+},
+{
+"type": "way",
+"id": 429274873,
+"center": {
+"lat": 51.1893029,
+"lon": 4.4792642
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 429274874,
+"center": {
+"lat": 51.1899119,
+"lon": 4.4797691
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 466143796,
+"center": {
+"lat": 51.069189,
+"lon": 4.2792111
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899"
+}
+},
+{
+"type": "way",
+"id": 492537867,
+"center": {
+"lat": 51.181918,
+"lon": 4.4729497
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 492537868,
+"center": {
+"lat": 51.1816285,
+"lon": 4.4713923
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 514709383,
+"center": {
+"lat": 51.0751118,
+"lon": 4.4918966
+},
+"tags": {
+"building": "yes",
+"name": "Fort van Duffel",
+"tourism": "museum",
+"website": "https://www.fortduffel.be"
+}
+},
+{
+"type": "way",
+"id": 521610033,
+"center": {
+"lat": 51.1230812,
+"lon": 4.1038574
+},
+"tags": {
+"highway": "residential",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Fortenstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 537706267,
+"center": {
+"lat": 51.1645736,
+"lon": 4.4304907
+},
+"tags": {
+"intermittent": "no",
+"name": "Fortloop",
+"waterway": "stream",
+"width": "1.5"
+}
+},
+{
+"type": "way",
+"id": 544793155,
+"center": {
+"lat": 51.202415,
+"lon": 4.4941646
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/87764",
+"leisure": "park",
+"name": "Fort 2",
+"ref:OnroerendErfgoed": "87764"
+}
+},
+{
+"type": "way",
+"id": 549393293,
+"center": {
+"lat": 51.182229,
+"lon": 4.4740845
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "drain"
+}
+},
+{
+"type": "way",
+"id": 552619741,
+"center": {
+"lat": 51.1677726,
+"lon": 4.4330969
+},
+"tags": {
+"addr:city": "Edegem",
+"addr:postcode": "2650",
+"addr:street": "Fort V-straat",
+"description": "This brick fort was built in the year 1860- 1864 with beautiful masonry and stone decorations. Now it serves the purpose as a park that promotes a more active lifestyle and the conservation of bats. Together with Hof Ter Linden it formes one big park.",
+"email": "cultuur@edegem.be",
+"fax": "+32 3 289 22 77",
+"leisure": "park",
+"name": "Fort 5",
+"phone": "+32 3 289 26 50",
+"website": "http://v2.fortengordels.ocs01.pure-communication.be/forten/fort-5-edegem",
+"wheelchair": "yes",
+"wikidata": "Q2788911",
+"wikimedia_commons": "Category:Fort V (Edegem)",
+"wikipedia": "nl:Fort 5"
+}
+},
+{
+"type": "way",
+"id": 626548387,
+"center": {
+"lat": 51.201461,
+"lon": 4.4910576
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 639789979,
+"center": {
+"lat": 51.0643299,
+"lon": 4.5080231
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortsesteenweg"
+}
+},
+{
+"type": "way",
+"id": 649275686,
+"center": {
+"lat": 51.2590504,
+"lon": 4.3121623
+},
+"tags": {
+"name": "Fort Sint-Filips",
+"power": "substation",
+"voltage": "150000"
+}
+},
+{
+"type": "way",
+"id": 658558935,
+"center": {
+"lat": 51.0665367,
+"lon": 4.2867257
+},
+"tags": {
+"bicycle": "no",
+"highway": "path",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899",
+"surface": "grass"
+}
+},
+{
+"type": "way",
+"id": 666867251,
+"center": {
+"lat": 51.2677731,
+"lon": 4.1134724
+},
+"tags": {
+"check_date:cycleway": "2026-04-12",
+"cyclestreet": "yes",
+"cycleway:both": "shared_lane",
+"cycleway:both:lane": "pictogram",
+"highway": "unclassified",
+"lane_markings": "no",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fort Bedmarstraat",
+"sidewalk": "no",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 691142616,
+"center": {
+"lat": 51.2064572,
+"lon": 4.5000387
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691142617,
+"center": {
+"lat": 51.2063754,
+"lon": 4.4989719
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691941372,
+"center": {
+"lat": 51.2065655,
+"lon": 4.5021037
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691941373,
+"center": {
+"lat": 51.2065317,
+"lon": 4.5011278
+},
+"tags": {
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691946753,
+"center": {
+"lat": 51.2065981,
+"lon": 4.5030557
+},
+"tags": {
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691946754,
+"center": {
+"lat": 51.2066003,
+"lon": 4.5031235
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691946755,
+"center": {
+"lat": 51.2066032,
+"lon": 4.5032336
+},
+"tags": {
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691946756,
+"center": {
+"lat": 51.2066281,
+"lon": 4.5040593
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691969575,
+"center": {
+"lat": 51.2066523,
+"lon": 4.5048661
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 691969576,
+"center": {
+"lat": 51.2065487,
+"lon": 4.505235
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 723965529,
+"center": {
+"lat": 51.1892862,
+"lon": 4.3217346
+},
+"tags": {
+"landuse": "military",
+"name": "Fort Kruibeke"
+}
+},
+{
+"type": "way",
+"id": 778951631,
+"center": {
+"lat": 51.0055507,
+"lon": 4.1218363
+},
+"tags": {
+"highway": "track",
+"name": "Fortwegel",
+"official_vicinal_ref": "114_346_1",
+"surface": "dirt",
+"tracktype": "grade4",
+"vicinal_ref": "Wegel nr. 346"
+}
+},
+{
+"type": "way",
+"id": 794738823,
+"center": {
+"lat": 51.1835748,
+"lon": 4.4824314
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "path",
+"name": "Fortstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 805380758,
+"center": {
+"lat": 51.0590424,
+"lon": 4.5076479
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 805380759,
+"center": {
+"lat": 51.0590984,
+"lon": 4.507487
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 805380760,
+"center": {
+"lat": 51.0570139,
+"lon": 4.5159167
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 867495457,
+"center": {
+"lat": 51.1636103,
+"lon": 4.4004366
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"name": "Fort VI-straat",
+"sidewalk": "left",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 888882443,
+"center": {
+"lat": 51.06927,
+"lon": 4.2798805
+},
+"tags": {
+"bicycle": "yes",
+"foot": "yes",
+"highway": "unclassified",
+"horse": "no",
+"maxspeed": "50",
+"motor_vehicle": "no",
+"motorcar": "no",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899"
+}
+},
+{
+"type": "way",
+"id": 892425159,
+"center": {
+"lat": 51.0824624,
+"lon": 4.2343506
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"addr:housenumber": "228",
+"addr:street": "Barelstraat",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/1862",
+"historic": "fort",
+"layer": "-1",
+"location": "surface",
+"name": "Fort van Bornem",
+"ref:OnroerendErfgoed": "1862",
+"wikidata": "Q2681436",
+"wikipedia": "nl:Fort van Bornem"
+}
+},
+{
+"type": "way",
+"id": 898070877,
+"center": {
+"lat": 51.139769,
+"lon": 4.2496029
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/301487",
+"historic": "fort",
+"name": "Schans Lauwershoek",
+"ref:OnroerendErfgoed": "301487",
+"source:geometry:date": "2008-09-10",
+"source:geometry:ref": "Gbg/827961"
+}
+},
+{
+"type": "way",
+"id": 898072753,
+"center": {
+"lat": 51.1570018,
+"lon": 4.2402601
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "private",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/301485",
+"historic": "fort",
+"name": "Schans Landmolen",
+"ref:OnroerendErfgoed": "301485",
+"source:geometry:date": "2011-01-31",
+"source:geometry:ref": "Gbg/176457"
+}
+},
+{
+"type": "way",
+"id": 903900555,
+"center": {
+"lat": 51.2809799,
+"lon": 4.4506849
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903900556,
+"center": {
+"lat": 51.2813322,
+"lon": 4.4516299
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903900557,
+"center": {
+"lat": 51.2801957,
+"lon": 4.4488189
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903900558,
+"center": {
+"lat": 51.2806473,
+"lon": 4.4496862
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903900559,
+"center": {
+"lat": 51.2796905,
+"lon": 4.4470474
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903910104,
+"center": {
+"lat": 51.2778161,
+"lon": 4.437279
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903910105,
+"center": {
+"lat": 51.2782268,
+"lon": 4.4394334
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903910106,
+"center": {
+"lat": 51.277289,
+"lon": 4.4344705
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 903910107,
+"center": {
+"lat": 51.2774172,
+"lon": 4.4350536
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 912557992,
+"center": {
+"lat": 51.1639465,
+"lon": 4.4289318
+},
+"tags": {
+"access": "yes",
+"foot": "yes",
+"highway": "path",
+"incline": "0%",
+"informal": "yes",
+"motor_vehicle": "service",
+"name": "Fortlooppad",
+"name:etymology:wikidata": "Q2788911",
+"surface": "ground",
+"width": "3"
+}
+},
+{
+"type": "way",
+"id": 941047942,
+"center": {
+"lat": 51.1649669,
+"lon": 4.3774977
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "permit",
+"addr:city": "Antwerpen",
+"addr:housenumber": "40",
+"addr:street": "Legerstraat",
+"boundary": "protected_area",
+"description": "Natura 2000: Historische fortengordels van Antwerpen als vleermuizenhabitats",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/11612",
+"historic": "fort",
+"image": "http://www.flickr.com/photos/24405203@N03/4017552994/",
+"leisure": "nature_reserve",
+"name": "Fort 7",
+"natura2000_sitecode": "BE2100045",
+"official_name": "Fort VII",
+"operator": "Natuurpunt Beheer v.z.w.",
+"protect_class": "97",
+"protection_title": "Natura 2000",
+"ref:OnroerendErfgoed": "11612",
+"ref:natura2000": "6",
+"start_date": "1864",
+"wikidata": "Q2468403",
+"wikipedia": "nl:Fort 7"
+}
+},
+{
+"type": "way",
+"id": 941512132,
+"center": {
+"lat": 51.2943724,
+"lon": 4.285507
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "yes",
+"addr:city": "Beveren",
+"addr:street": "Ketenislaan",
+"boundary": "protected_area",
+"description": "Natura 2000: Historische fortengordels van Antwerpen als vleermuizenhabitats",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/200754",
+"historic": "fort",
+"image": "https://upload.wikimedia.org/wikipedia/commons/8/89/FORT_LIEFKENSHOEK_-_panoramio_%286%29.jpg",
+"leisure": "nature_reserve",
+"name": "Fort Liefkenshoek",
+"natura2000_sitecode": "BE2100045",
+"operator": "Natuurpunt Beheer v.z.w.",
+"protect_class": "97",
+"protection_title": "Natura 2000",
+"ref:OnroerendErfgoed": "200754",
+"ref:natura2000": "6",
+"start_date": "1579",
+"wikidata": "Q2789816",
+"wikipedia": "nl:Fort Liefkenshoek"
+}
+},
+{
+"type": "way",
+"id": 941702623,
+"center": {
+"lat": 51.3423195,
+"lon": 4.3527687
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"addr:city": "Stabroek",
+"addr:street": "Abtsdreef",
+"boundary": "protected_area",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/84250",
+"historic": "fort",
+"leisure": "nature_reserve",
+"name": "Fort van Stabroek",
+"natura2000_sitecode": "BE2100045",
+"operator": "Natuurpunt Beheer v.z.w.",
+"protect_class": "97",
+"protection_title": "Natura 2000",
+"ref:OnroerendErfgoed": "84250",
+"ref:natura2000": "6",
+"start_date": "1907",
+"url": "https://www.fortengordels.be/forten/fort-van-stabroek",
+"website": "https://www.stafort.be",
+"wikidata": "Q2513106",
+"wikipedia": "nl:Fort van Stabroek"
+}
+},
+{
+"type": "way",
+"id": 956146301,
+"center": {
+"lat": 51.2636174,
+"lon": 4.4577666
+},
+"tags": {
+"access": "yes",
+"historic": "fort",
+"name": "Fort van Merksem",
+"name:en": "Fort of Merksem",
+"name:nl": "Fort van Merksem",
+"operator": "Stad Antwerpen",
+"start_date": "1876",
+"wikidata": "Q5120930",
+"wikipedia": "nl:Fort van Merksem"
+}
+},
+{
+"type": "way",
+"id": 971276440,
+"center": {
+"lat": 51.1508688,
+"lon": 4.6200545
+},
+"tags": {
+"highway": "service",
+"name": "Fortstraat",
+"service": "driveway"
+}
+},
+{
+"type": "way",
+"id": 990526888,
+"center": {
+"lat": 51.2693015,
+"lon": 4.1141659
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "30",
+"name": "Fort Bedmarstraat"
+}
+},
+{
+"type": "way",
+"id": 1009615889,
+"center": {
+"lat": 51.2788706,
+"lon": 4.4424512
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009615891,
+"center": {
+"lat": 51.2789033,
+"lon": 4.4426002
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009615892,
+"center": {
+"lat": 51.2788272,
+"lon": 4.4422604
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009615893,
+"center": {
+"lat": 51.2787831,
+"lon": 4.4420683
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009615894,
+"center": {
+"lat": 51.2787437,
+"lon": 4.4419014
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009615895,
+"center": {
+"lat": 51.278432,
+"lon": 4.4408337
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623762,
+"center": {
+"lat": 51.2789693,
+"lon": 4.4429
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623763,
+"center": {
+"lat": 51.2790641,
+"lon": 4.4433277
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623766,
+"center": {
+"lat": 51.2791007,
+"lon": 4.4434859
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623767,
+"center": {
+"lat": 51.2791522,
+"lon": 4.443714
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623768,
+"center": {
+"lat": 51.2790289,
+"lon": 4.4431708
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009623769,
+"center": {
+"lat": 51.2791284,
+"lon": 4.4436066
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632413,
+"center": {
+"lat": 51.2793986,
+"lon": 4.4448079
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632414,
+"center": {
+"lat": 51.2793298,
+"lon": 4.4444819
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632415,
+"center": {
+"lat": 51.2793681,
+"lon": 4.4446626
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632416,
+"center": {
+"lat": 51.2792799,
+"lon": 4.4442619
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632417,
+"center": {
+"lat": 51.2793054,
+"lon": 4.4443725
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632418,
+"center": {
+"lat": 51.2792327,
+"lon": 4.4440589
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009632419,
+"center": {
+"lat": 51.279185,
+"lon": 4.4438578
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009636495,
+"center": {
+"lat": 51.2795073,
+"lon": 4.4456093
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009636496,
+"center": {
+"lat": 51.2794673,
+"lon": 4.4452743
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1009636497,
+"center": {
+"lat": 51.2794226,
+"lon": 4.4449561
+},
+"tags": {
+"name": "Fortuinbeek",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1030335863,
+"center": {
+"lat": 51.1977584,
+"lon": 4.4941844
+},
+"tags": {
+"cycleway": "track",
+"highway": "tertiary",
+"maxspeed": "50",
+"maxweight": "5.5",
+"name": "Schanslaan"
+}
+},
+{
+"type": "way",
+"id": 1051483530,
+"center": {
+"lat": 51.2786332,
+"lon": 4.4415834
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1051483531,
+"center": {
+"lat": 51.27833,
+"lon": 4.4400654
+},
+"tags": {
+"layer": "-1",
+"name": "Fortuinbeek",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1064620208,
+"center": {
+"lat": 51.0637787,
+"lon": 4.5069028
+},
+"tags": {
+"access": "private",
+"highway": "unclassified",
+"name": "Fortsesteenweg"
+}
+},
+{
+"type": "way",
+"id": 1075541986,
+"center": {
+"lat": 51.3043071,
+"lon": 4.5115524
+},
+"tags": {
+"highway": "residential",
+"name": "Fortsebaan"
+}
+},
+{
+"type": "way",
+"id": 1087259580,
+"center": {
+"lat": 51.1188487,
+"lon": 4.5966165
+},
+"tags": {
+"highway": "unclassified",
+"name": "Fortweg"
+}
+},
+{
+"type": "way",
+"id": 1093310820,
+"center": {
+"lat": 51.1717015,
+"lon": 4.4333619
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fort V-straat",
+"name:etymology:wikidata": "Q2788911",
+"oneway": "no",
+"sidewalk": "both",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1093310822,
+"center": {
+"lat": 51.1721446,
+"lon": 4.4337016
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fort V-straat",
+"name:etymology:wikidata": "Q2788911",
+"oneway": "no",
+"sidewalk": "both",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1110581558,
+"center": {
+"lat": 51.0620801,
+"lon": 4.5114743
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"maxspeed": "50",
+"name": "Fortsesteenweg",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1154708170,
+"center": {
+"lat": 51.2256546,
+"lon": 4.5111596
+},
+"tags": {
+"area": "yes",
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"covered": "no",
+"highway": "platform",
+"lit": "yes",
+"name": "Fortveld",
+"name:operator:De_Lijn": "Wijnegem Fortveld",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"railway": "platform",
+"ref:De_Lijn": "106042",
+"route_ref:De_Lijn": "10;34;37a;40;403;404;424;A9",
+"shelter": "yes",
+"tram": "yes",
+"wheelchair": "yes",
+"wikidata": "Q114240724",
+"zone:De_Lijn": "08"
+}
+},
+{
+"type": "way",
+"id": 1154712763,
+"center": {
+"lat": 51.2252252,
+"lon": 4.5115523
+},
+"tags": {
+"bench": "no",
+"covered": "no",
+"lit": "yes",
+"name": "Fortveld",
+"name:operator:De_Lijn": "Wijnegem Fortveld",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"railway": "platform",
+"ref:De_Lijn": "102932",
+"route_ref:De_Lijn": "10",
+"shelter": "no",
+"tram": "yes"
+}
+},
+{
+"type": "way",
+"id": 1154712782,
+"center": {
+"lat": 51.2251936,
+"lon": 4.5116023
+},
+"tags": {
+"bench": "no",
+"bin": "yes",
+"covered": "no",
+"lit": "yes",
+"name": "Fortveld",
+"name:operator:De_Lijn": "Wijnegem Fortveld",
+"network": "DLAn",
+"network:wikidata": "Q614819",
+"operator": "De Lijn",
+"operator:wikidata": "Q614819",
+"public_transport": "platform",
+"railway": "platform",
+"ref:De_Lijn": "102934",
+"route_ref:De_Lijn": "A9",
+"shelter": "no",
+"tactile_paving": "no",
+"tram": "yes"
+}
+},
+{
+"type": "way",
+"id": 1162419539,
+"center": {
+"lat": 51.2435699,
+"lon": 4.6002933
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "no",
+"addr:city": "Schilde",
+"addr:street": "Schanslaan",
+"alt_name": "Schans Schilde",
+"building": "yes",
+"description": "Schans",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/84247",
+"historic": "fort",
+"name": "De Schans",
+"ref:OnroerendErfgoed": "84247",
+"website": "https://www.fortengordels.be/forten/schans-van-schilde",
+"wikidata": "Q2053384",
+"wikipedia": "nl:Schans van Schilde"
+}
+},
+{
+"type": "way",
+"id": 1182287082,
+"center": {
+"lat": 51.2591599,
+"lon": 4.3077907
+},
+"tags": {
+"OnroerendErfgoed:criteria": "BE",
+"access": "no",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://id.erfgoed.net/erfgoedobjecten/306171",
+"historic": "fort",
+"location": "underground",
+"name": "Fort Sint-Filips",
+"ref:OnroerendErfgoed": "306171",
+"ruins": "yes",
+"source": "https://www.youtube.com/embed/vw9brH6XK4k?rel=0",
+"start_date": "1584",
+"wikidata": "Q2191373",
+"wikipedia": "nl:Fort Sint-Filips (Antwerpen)"
+}
+},
+{
+"type": "way",
+"id": 1222194430,
+"center": {
+"lat": 51.1675092,
+"lon": 4.3495326
+},
+"tags": {
+"highway": "unclassified",
+"maxspeed": "50",
+"name": "Schansstraat",
+"oneway": "yes",
+"source:maxspeed": "BE-VLG:urban",
+"zone:traffic": "BE-VLG:urban"
+}
+},
+{
+"type": "way",
+"id": 1222194431,
+"center": {
+"lat": 51.1674445,
+"lon": 4.3497286
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "unclassified",
+"lane_markings": "no",
+"name": "Schansstraat",
+"oneway": "yes",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 1237590180,
+"center": {
+"lat": 51.1657915,
+"lon": 4.3775571
+},
+"tags": {
+"building": "yes",
+"historic": "fort",
+"historic:civilization": "19th_Century",
+"name": "Binnenfort (Fort 7)"
+}
+},
+{
+"type": "way",
+"id": 1306016120,
+"center": {
+"lat": 51.1994094,
+"lon": 4.4908376
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "asphalt"
+}
+},
+{
+"type": "way",
+"id": 1306076983,
+"center": {
+"lat": 51.2047947,
+"lon": 4.4875841
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "living_street",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat",
+"surface": "paving_stones"
+}
+},
+{
+"type": "way",
+"id": 1313929970,
+"center": {
+"lat": 51.1755465,
+"lon": 4.4572081
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "residential",
+"lanes": "3",
+"lanes:backward": "2",
+"lanes:forward": "1",
+"lit": "yes",
+"maxspeed": "30",
+"name": "Fortstraat",
+"sidewalk": "right",
+"surface": "asphalt",
+"turn:lanes:backward": "left|right"
+}
+},
+{
+"type": "way",
+"id": 1362256045,
+"center": {
+"lat": 51.320246,
+"lon": 4.4390469
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"maxspeed:default": "BE-VLG:urban",
+"name": "Fortsteenweg"
+}
+},
+{
+"type": "way",
+"id": 1376137326,
+"center": {
+"lat": 51.1945503,
+"lon": 4.4734704
+},
+"tags": {
+"cycleway:left": "no",
+"cycleway:right": "track",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fort III straat",
+"schoolstreet": "yes",
+"sidewalk": "both"
+}
+},
+{
+"type": "way",
+"id": 1377004965,
+"center": {
+"lat": 51.1181294,
+"lon": 4.5838455
+},
+"tags": {
+"highway": "unclassified",
+"lanes": "2",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Fortweg",
+"sidewalk": "no",
+"source:maxspeed": "BE:zone50",
+"surface": "cobblestone",
+"zone:traffic": "BE-VLG:rural"
+}
+},
+{
+"type": "way",
+"id": 1393126107,
+"center": {
+"lat": 51.20013,
+"lon": 4.490963
+},
+"tags": {
+"highway": "living_street",
+"lit": "yes",
+"maxspeed": "20",
+"maxspeed:default": "living_street",
+"maxweight": "3.5",
+"maxweight:conditional": "none @ delivery",
+"name": "Fort II straat"
+}
+},
+{
+"type": "way",
+"id": 1420121578,
+"center": {
+"lat": 51.1639882,
+"lon": 4.3797927
+},
+"tags": {
+"building": "yes",
+"historic": "fort"
+}
+},
+{
+"type": "way",
+"id": 1420121579,
+"center": {
+"lat": 51.1635123,
+"lon": 4.3774293
+},
+"tags": {
+"building": "yes",
+"historic": "fort"
+}
+},
+{
+"type": "way",
+"id": 1420121580,
+"center": {
+"lat": 51.163965,
+"lon": 4.3774139
+},
+"tags": {
+"building": "yes",
+"historic": "fort",
+"layer": "-1"
+}
+},
+{
+"type": "way",
+"id": 1420121581,
+"center": {
+"lat": 51.1640689,
+"lon": 4.3750645
+},
+"tags": {
+"building": "yes",
+"historic": "fort"
+}
+},
+{
+"type": "way",
+"id": 1460832054,
+"center": {
+"lat": 51.2607709,
+"lon": 4.4587816
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"maxspeed:zone": "yes",
+"name": "Fortsteenweg",
+"zone:maxspeed": "BE:30"
+}
+},
+{
+"type": "way",
+"id": 1468643630,
+"center": {
+"lat": 51.1978082,
+"lon": 4.4942357
+},
+"tags": {
+"bicycle": "use_sidepath",
+"highway": "tertiary",
+"maxspeed": "50",
+"maxweight": "5.5",
+"name": "Schanslaan"
+}
+},
+{
+"type": "way",
+"id": 1470818518,
+"center": {
+"lat": 51.0060708,
+"lon": 4.1329024
+},
+"tags": {
+"crossing:markings": "zebra",
+"highway": "residential",
+"lit": "yes",
+"maxspeed": "50",
+"name": "Fortstraat"
+}
+},
+{
+"type": "way",
+"id": 1498800813,
+"center": {
+"lat": 51.2658799,
+"lon": 4.1143265
+},
+"tags": {
+"check_date:cycleway": "2026-04-12",
+"cyclestreet": "yes",
+"cycleway:both": "no",
+"highway": "unclassified",
+"lane_markings": "no",
+"maxspeed": "50",
+"name": "Fortstraat",
+"oneway": "no",
+"sidewalk": "no",
+"smoothness": "intermediate",
+"source:maxspeed": "sign",
+"surface": "concrete"
+}
+},
+{
+"type": "way",
+"id": 1498800816,
+"center": {
+"lat": 51.2659339,
+"lon": 4.1129454
+},
+"tags": {
+"cycleway:both": "shared_lane",
+"cycleway:both:lane": "pictogram",
+"highway": "unclassified",
+"maxspeed": "30",
+"name": "Fort Bedmarstraat",
+"sidewalk": "no"
+}
+},
+{
+"type": "way",
+"id": 1548079855,
+"center": {
+"lat": 51.0675912,
+"lon": 4.2857167
+},
+"tags": {
+"foot": "yes",
+"highway": "cycleway",
+"name": "Fortbaan",
+"name:etymology:wikidata": "Q2439899",
+"surface": "compacted"
+}
+},
+{
+"type": "way",
+"id": 1553695616,
+"center": {
+"lat": 51.3196106,
+"lon": 4.446728
+},
+"tags": {
+"highway": "residential",
+"maxspeed": "30",
+"name": "Fortsteenweg"
+}
+},
+{
+"type": "way",
+"id": 1558105546,
+"center": {
+"lat": 51.1858397,
+"lon": 4.4758004
+},
+"tags": {
+"name": "Fortloop",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1558105547,
+"center": {
+"lat": 51.1838202,
+"lon": 4.474797
+},
+"tags": {
+"layer": "-1",
+"name": "Fortloop",
+"tunnel": "culvert",
+"waterway": "stream"
+}
+},
+{
+"type": "way",
+"id": 1558344107,
+"center": {
+"lat": 51.1643195,
+"lon": 4.353695
+},
+"tags": {
+"highway": "cycleway",
+"lit": "yes",
+"name": "Schansstraat",
+"surface": "asphalt"
+}
+},
+{
+"type": "relation",
+"id": 1802060,
+"center": {
+"lat": 51.0682982,
+"lon": 4.2823486
+},
+"tags": {
+"name": "Fortbaan",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 2110416,
+"center": {
+"lat": 51.1100297,
+"lon": 4.422299
+},
+"tags": {
+"name": "Schanshoeveweg",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 2550689,
+"center": {
+"lat": 51.1505387,
+"lon": 4.6254344
+},
+"tags": {
+"name": "Fortweg",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 2781324,
+"center": {
+"lat": 51.1181048,
+"lon": 4.5908398
+},
+"tags": {
+"addr:city": "Lier",
+"addr:country": "BE",
+"addr:postcode": "2500",
+"name": "Fortweg",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 2982445,
+"center": {
+"lat": 51.0567303,
+"lon": 4.3481064
+},
+"tags": {
+"addr:city": "Willebroek",
+"addr:country": "BE",
+"addr:postcode": "2830",
+"name": "Fortlaan",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 3120716,
+"center": {
+"lat": 51.0195374,
+"lon": 4.4660091
+},
+"tags": {
+"addr:city": "Mechelen",
+"addr:country": "BE",
+"addr:postcode": "2800",
+"addr:province": "Antwerpen",
+"name": "Fortuinstraat",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 3120727,
+"center": {
+"lat": 51.045479,
+"lon": 4.4425691
+},
+"tags": {
+"addr:city": "Battel",
+"addr:country": "BE",
+"addr:postcode": "2800",
+"addr:province": "Antwerpen",
+"name": "Schansveld",
+"type": "associatedStreet"
+}
+},
+{
+"type": "relation",
+"id": 5351175,
+"center": {
+"lat": 51.165966,
+"lon": 4.405481
+},
+"tags": {
+"historic": "fort",
+"start_date": "1865",
+"type": "multipolygon"
+}
+},
+{
+"type": "relation",
+"id": 7883884,
+"center": {
+"lat": 51.2027912,
+"lon": 4.4926753
+},
+"tags": {
+"building": "yes",
+"historic": "fort",
+"name": "Fort 2",
+"type": "multipolygon"
+}
+},
+{
+"type": "relation",
+"id": 9991632,
+"center": {
+"lat": 51.1673077,
+"lon": 4.432996
+},
+"tags": {
+"intermittent": "no",
+"name": "Fortgracht",
+"natural": "water",
+"type": "multipolygon",
+"water": "moat"
+}
+},
+{
+"type": "relation",
+"id": 10325834,
+"center": {
+"lat": 51.1687012,
+"lon": 4.4328943
+},
+"tags": {
+"OnroerendErfgoed:criteria": "M",
+"addr:housenumber": "55",
+"addr:street": "Vestinglaan",
+"building": "yes",
+"heritage": "4",
+"heritage:operator": "OnroerendErfgoed",
+"heritage:website": "https://inventaris.onroerenderfgoed.be/dibe/relict/12948",
+"historic": "fort",
+"image": "https://commons.wikimedia.org/wiki/File:Fort_V_aerial_view.JPG",
+"name": "Fort 5",
+"ref:OnroerendErfgoed": "12948",
+"source:geometry:date": "2015-06-26",
+"source:geometry:ref": "Gbg/1006035",
+"type": "multipolygon",
+"wikimedia_commons": "Category:Fort V (Edegem)",
+"wikipedia": "nl:Fort 5"
+}
+},
+{
+"type": "relation",
+"id": 11215855,
+"center": {
+"lat": 51.2620115,
+"lon": 4.3089331
+},
+"tags": {
+"name": "Fort Sint-Filips",
+"natural": "scrub",
+"type": "multipolygon"
+}
+},
+{
+"type": "relation",
+"id": 13266656,
+"center": {
+"lat": 51.0565231,
+"lon": 4.3414598
+},
+"tags": {
+"abandoned:amenity": "prison_camp",
+"access": "customers",
+"addr:city": "Willebroek",
+"addr:country": "BE",
+"addr:housenumber": "57B",
+"addr:postcode": "2830",
+"addr:street": "Brandstraat",
+"building": "fort",
+"historic": "fort",
+"name": "Fort Breendonk",
+"start_date": "1906",
+"type": "multipolygon",
+"wikidata": "Q700580",
+"wikimedia_commons": "Category:Fort van Breendonk",
+"wikipedia": "nl:Fort van Breendonk"
+}
+},
+{
+"type": "relation",
+"id": 15608273,
+"center": {
+"lat": 51.2255912,
+"lon": 4.5112
+},
+"tags": {
+"name": "Fortveld",
+"operator": "De Lijn",
+"public_transport": "stop_area",
+"type": "public_transport"
+}
+},
+{
+"type": "relation",
+"id": 15608274,
+"center": {
+"lat": 51.2256393,
+"lon": 4.5111596
+},
+"tags": {
+"name": "Fortveld",
+"operator": "De Lijn",
+"public_transport": "stop_area",
+"type": "public_transport"
+}
+},
+{
+"type": "relation",
+"id": 15608341,
+"center": {
+"lat": 51.2252373,
+"lon": 4.5115523
+},
+"tags": {
+"name": "Fortveld",
+"operator": "De Lijn",
+"public_transport": "stop_area",
+"type": "public_transport"
+}
+},
+{
+"type": "relation",
+"id": 15608342,
+"center": {
+"lat": 51.2252019,
+"lon": 4.5116023
+},
+"tags": {
+"name": "Fortveld",
+"operator": "De Lijn",
+"public_transport": "stop_area",
+"type": "public_transport"
+}
+},
+{
+"type": "relation",
+"id": 22318930,
+"center": {
+"lat": 51.1661643,
+"lon": 4.348142
+},
+"tags": {
+"building": "yes",
+"historic": "fort",
+"historic:civilization": "19th_Century",
+"name": "Binnenfort (Fort 8)",
+"type": "multipolygon"
+}
+}
+]
+}

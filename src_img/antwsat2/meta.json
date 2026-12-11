@@ -1,0 +1,13 @@
+{
+ "meta": [],
+ "categories": {},
+ "clips": [
+  {
+   "overpass": "[out:json][timeout:120];(nwr[\"historic\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"name\"~\"^(Fort|Schans|Redoute)\"](51.0,4.1,51.42,4.76););out center tags;",
+   "file": "osm000.json",
+   "elements": 324,
+   "credit": "(c) OpenStreetMap contributors, ODbL",
+   "from": "overpass: [out:json][timeout:120];(nwr[\"historic\"=\"fort\"](51.0,4.1,51.42,4.76);nwr[\"name\"~\"^(Fort|Schans|Redoute)\"](51.0,4.1,51.42,4.76););out center tags;"
+  }
+ ]
+}

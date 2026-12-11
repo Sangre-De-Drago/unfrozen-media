@@ -6,7 +6,8 @@ Request file src_img/requests/<batch>.txt, one entry per line:
   width: <px>                thumb width for the lines that follow (default 480)
   video: <File:Name.webm> | <a>-<b>   a silent H.264 clip of seconds a..b (at most 1080 lines), plus its still and licence
   audio: <File:Name.ogg> | <a>-<b>   a sound file cut to a..b, as 48 kHz FLAC
-  tiles: <usgs-imagery|usgs-topo> <z> <lat0> <lon0> <lat1> <lon1>   public-domain USGS map tiles stitched into one image
+  tiles: <usgs-imagery|usgs-topo|eox-s2> <z> <lat0> <lon0> <lat1> <lon1>   map tiles stitched into one image (USGS public domain; eox-s2: Sentinel-2 cloudless 2016, CC BY 4.0)
+  overpass: <Overpass QL>    OpenStreetMap data for the query, as JSON (ODbL, credit OpenStreetMap contributors)
   frames: <File:Name.webm> | <s>      a contact sheet: one small frame every s seconds, row by row (frame k at about k*s + s/2), plus the duration
 Videos found by search: or cat: get only their still frame and licence.
 Writes <batch>/<n>_<name>.jpg, <batch>/v<n>_<name>_<a>-<b>.mp4 and <batch>/meta.json (title, license, artist, credit, date, description, page url)."""
@@ -112,7 +113,16 @@ def audio(title, rng, root, n):
     subprocess.run(cmd, check=True); os.remove(tmp)
     return dict(title=title, audio=os.path.basename(fn), source=src, range=rng)
 TILESETS = {'usgs-imagery': 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}',
-            'usgs-topo': 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}'}
+            'usgs-topo': 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}',
+            'eox-s2': 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'}          # Sentinel-2 cloudless 2016 (EOX), CC BY 4.0
+CREDITS = {'usgs-imagery': 'USGS The National Map (public domain)', 'usgs-topo': 'USGS The National Map (public domain)',
+           'eox-s2': 'Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'}
+def overpass(q, root, n):
+    """OpenStreetMap data for one Overpass QL query, saved as JSON (data (c) OpenStreetMap contributors, ODbL)"""
+    req = urllib.request.Request('https://overpass-api.de/api/interpreter', data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=180) as r: d = json.loads(r.read().decode('utf-8'))
+    fn = os.path.join(root, 'osm%03d.json' % n); json.dump(d, open(fn, 'w'), ensure_ascii=False, indent=0)
+    return dict(overpass=q, file=os.path.basename(fn), elements=len(d.get('elements', [])), credit='(c) OpenStreetMap contributors, ODbL')
 def tiles(spec, root, n):
     """public-domain USGS National Map tiles stitched into one image: '<set> <z> <lat0> <lon0> <lat1> <lon1>'"""
     import math, io
@@ -133,8 +143,7 @@ def tiles(spec, root, n):
             except Exception as e: miss += 1
             time.sleep(0.05)
     fn = os.path.join(root, 'm%03d_%s_z%d.jpg' % (n, ts, z)); img.save(fn, quality=92)
-    return dict(tiles=spec, file=os.path.basename(fn), origin_tile=[tx0, ty0], z=z, missing=miss,
-                credit='USGS The National Map (public domain)')
+    return dict(tiles=spec, file=os.path.basename(fn), origin_tile=[tx0, ty0], z=z, missing=miss, credit=CREDITS.get(ts, ''))
 def main(batch):
     root = os.path.join('src_img', batch); os.makedirs(root, exist_ok=True)
     width = 480; seen = []; meta = []; cats = {}; clips = []
@@ -161,6 +170,10 @@ def main(batch):
         elif kind == 'tiles':
             try: c = tiles(val, root, len(clips))
             except Exception as e: c = dict(tiles=val, error=str(e))
+            c['from'] = line; clips.append(c); continue
+        elif kind == 'overpass':
+            try: c = overpass(val, root, len(clips))
+            except Exception as e: c = dict(overpass=val, error=str(e))
             c['from'] = line; clips.append(c); continue
         elif kind == 'search': titles = search(val)
         elif kind == 'cat': titles, subs = cat(val); cats[val] = subs

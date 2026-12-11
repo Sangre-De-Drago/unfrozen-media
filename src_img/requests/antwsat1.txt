@@ -1,0 +1,5 @@
+# Antwerp from space and the points of its rings, for the plasma reel P5 (owner 11.12.2026 15:13: "a real picture from space, then point by point a spiral is drawn")
+# Satellite: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0) - free to use with credit; the points: OpenStreetMap (ODbL)
+tiles: eox-s2 12 51.42 4.12 51.00 4.74
+tiles: eox-s2 13 51.27 4.32 51.17 4.48
+overpass: [out:json][timeout:120];(nwr["historic"="fort"](51.0,4.1,51.42,4.76);nwr["military"="fort"](51.0,4.1,51.42,4.76);nwr["name"~"^(Fort|Schans|Redoute)"](51.0,4.1,51.42,4.76););out center tags;

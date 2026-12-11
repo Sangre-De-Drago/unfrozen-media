@@ -24,11 +24,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
+          filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/src_img/
             !/tools/
+            !/drafts/*/
+      - name: Choose the draft folders to publish (owner 11.12.2026 18:13)
+        # The site had grown to 4.5 GB (GitHub's limit is 1 GB) and its deployments kept timing out.  Published now: everything outside drafts/ as
+        # before, and of drafts/ only the folders changed in the last 2 days, or listed in site_keep.txt (a draft planned for a later day), and never
+        # those in site_skip.txt.  The rest stays in the repository; put a folder in site_keep.txt (one name a line) before its drafts are published.
+        run: |
+          now=$(date +%s); keep=""
+          for f in $(git ls-tree -d --name-only HEAD drafts/); do
+            n=$(basename "$f"); t=$(git log -1 --format=%ct -- "$f")
+            if grep -qx "$n" site_keep.txt 2>/dev/null; then keep="$keep $n"; continue; fi
+            if grep -qx "$n" site_skip.txt 2>/dev/null; then continue; fi
+            if [ $((now - t)) -lt 172800 ]; then keep="$keep $n"; fi
+          done
+          echo "draft folders on the site:$keep"
+          { printf '/*\n!/src_img/\n!/tools/\n!/drafts/*/\n'; for n in $keep; do printf '/drafts/%s/\n' "$n"; done; } > /tmp/sparse.txt
+          git sparse-checkout set --no-cone --stdin < /tmp/sparse.txt
+          du -sh --exclude=.git . || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

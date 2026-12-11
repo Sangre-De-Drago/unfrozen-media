@@ -17,13 +17,12 @@ jobs:
           sparse-checkout: |
             tools
             marks
-            drafts/cdm1211
-            drafts/cape1211
-            drafts/antw1211
-            drafts/shiva1211
-            drafts/plasma1211
-            drafts/glou1211
           sparse-checkout-cone-mode: true
+      - name: Check out the draft folders named in the pending requests
+        run: |
+          for f in marks/requests/*.json; do b=$(basename "$f" .json); [ -f "marks/done/$b.json" ] && continue
+            python3 -c "import json, sys; print('\n'.join({'/'.join(i['file'].split('/')[:2]) for i in json.load(open(sys.argv[1]))['items']}))" "$f"; done | sort -u > /tmp/dirs.txt
+          cat /tmp/dirs.txt; [ -s /tmp/dirs.txt ] && git sparse-checkout add $(cat /tmp/dirs.txt) || true
       - name: Install ffmpeg
         run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Work the handle into the requested drafts

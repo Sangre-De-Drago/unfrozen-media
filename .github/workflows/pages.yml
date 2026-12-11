@@ -6,7 +6,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths-ignore: ['src_img/**', 'tools/**']
+    paths-ignore: ['src_img/**', 'tools/**', 'marks/**']      # a mark request starts mark-drafts, which deploys the site when it is done
   workflow_dispatch:
 permissions:
   contents: read

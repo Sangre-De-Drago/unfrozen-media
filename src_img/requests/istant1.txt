@@ -1,0 +1,9 @@
+# St. Anthony of Padua (Sent Antuan), Istiklal Caddesi, Istanbul (owner 16.12.2026 13:28): the three rose windows of the facade and the organ behind
+# the main rose. Previews of every file in the church's categories, to choose the photos for measuring and for the video (licence in meta.json).
+width: 1280
+cat: Category:St. Anthony of Padua Church in Istanbul
+cat: Category:Exterior of St. Anthony of Padua Church in Istanbul
+cat: Category:Interior of St. Anthony of Padua Church in Istanbul
+file: File:Church of Saint Antoine.jpg
+file: File:S. Antonio di Padova, Istanbul.jpg
+file: File:S. Antonio di Padova Catholic Church.jpg

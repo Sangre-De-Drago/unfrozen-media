@@ -1,0 +1,11 @@
+# St. Anthony of Padua, Istanbul: the same photos as istant2, at full size (istant2 came at the default 480 px).
+width: 4200
+file: File:St. Anthony of Padua Night.jpg
+file: File:St. Anthony of Padua Church - Beyoğlu, İstanbul, Turkey - October 10, 2025.jpg
+file: File:St. Antuan Katolik Kilisesi 2018-08-21 11.28.31 1791840536.JPG
+file: File:Church of Saint Antoine.jpg
+file: File:St. Anthoine of Padua Church.jpg
+file: File:San Antonio kilisesi dıstan görünüm.jpg
+file: File:St. Anthony of Padua Church in Istanbul (14).jpg
+file: File:Istanbul Along Istiklal Caddesi Sent Antuan Kilisesi june 2018 6744.jpg
+file: File:Istanbul, İstanbul, Turkey - panoramio (535).jpg

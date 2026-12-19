@@ -1,0 +1,15 @@
+# Island roses: the east rose of Palma Cathedral (Oculus Maior) from outside and the Korcula rose - candidates at a small width (isles6 found nothing: wrong category names).
+# Owner 19.12.2026 10:35: go-ahead to download and use the photos needed, credit and share-alike licences included.
+width: 320
+cat: Category:Exterior of Cathedral of Palma de Mallorca
+cat: Category:Cathedral of Palma de Mallorca
+cat: Category:Rose windows of Cathedral of Palma de Mallorca
+search: Catedral de Palma rosetón
+search: Palma Cathedral apse
+search: Kathedrale Palma Ostseite
+search: La Seu Palma rosassa major exterior
+cat: Category:Saint Mark's Cathedral (Korčula)
+cat: Category:Cathedral of Saint Mark (Korčula)
+search: Korčula cathedral rosette
+search: Korčula rose window
+search: Katedrala svetog Marka Korčula rozeta

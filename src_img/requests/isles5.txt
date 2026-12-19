@@ -1,0 +1,16 @@
+# Island roses and Santa Maria del Pi: the chosen photos at full size (candidates seen in src_img/isles2 and isles4).
+# Ta' Pinu (Gozo): Diego Delso, CC BY-SA 4.0; Matthew2007, CC BY-SA 4.0; Bogdan Giusca, CC BY-SA 3.0.  Santa Maria del Pi (Barcelona): Paolo da Reggio, public domain; Enfo, CC BY-SA 3.0;
+# Enric, CC BY-SA 4.0; PCB75, CC BY-SA 2.0.  Korcula: Nikl Gabor, CC BY-SA 3.0; rene boulay, CC BY-SA 3.0; Daniel Ortmann, CC BY-SA 2.5; Martin Broz, CC BY 3.0.
+# Owner 19.12.2026 10:35: go-ahead to download and use the photos needed, credit and share-alike licences included.
+width: 7000
+file: File:Santuario Nacional de la Virgen de Ta 'Pinu, Għarb, isla de Gozo, Malta, 2021-08-22, DD 33.jpg
+file: File:Ta' Pinu Sanctuary, Gharb, Gozo.jpg
+file: File:Gozo, Ta' Pinu Shrine front view.jpg
+file: File:Barcelona Santa Maria del Pi esterno.jpg
+file: File:41 Santa Maria del Pi, façana principal.jpg
+file: File:191 Santa Maria del Pi (Barcelona), façana principal.JPG
+file: File:Rosassa de Santa Maria del Pi a Barcelona.jpg
+file: File:Korčula St. Mark's Rózsablak - panoramio.jpg
+file: File:Croatie Peljesac Korcula Saint-Marc - panoramio.jpg
+file: File:Korcula tower.jpg
+file: File:Katedrala v Korcule, renesancni rozetove okno.jpg

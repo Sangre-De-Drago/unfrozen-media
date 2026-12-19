@@ -1,0 +1,14 @@
+# Island roses: more candidates at a small width - the east rose of Palma Cathedral from outside (the first searches gave interiors only) and closer views of the Korcula rose.
+# Owner 19.12.2026 10:35: go-ahead to download and use the photos needed, credit and share-alike licences included.
+width: 320
+search: Catedral de Mallorca rosetón exterior
+search: Palma Cathedral rose window exterior
+search: La Seu Palma de Mallorca east facade apse
+search: Palma Cathedral from the east
+cat: Category:Exterior of Palma Cathedral
+cat: Category:Rose windows of Palma Cathedral
+search: Korčula cathedral rose window
+search: Korčula katedrala rozeta
+search: Sveti Marko Korčula pročelje
+cat: Category:Cathedral of St. Mark, Korčula
+cat: Category:Korčula Cathedral

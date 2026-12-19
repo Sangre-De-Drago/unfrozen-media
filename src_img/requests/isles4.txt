@@ -1,0 +1,16 @@
+# Island roses and Santa Maria del Pi: more candidates at a small width (the first searches found nothing for Ta' Pinu and Korcula, no exterior of the Palma east rose, no facade of Santa Maria del Pi).
+# Owner 19.12.2026 10:35: go-ahead to download and use the photos needed, credit and share-alike licences included.
+width: 320
+search: Ta' Pinu Gozo
+search: Ta Pinu basilica Gharb
+cat: Category:Ta' Pinu
+cat: Category:Basilica of the National Shrine of the Blessed Virgin of Ta' Pinu
+search: Korčula cathedral
+search: Korcula katedrala svetog Marka
+cat: Category:Cathedral of Saint Mark in Korčula
+cat: Category:St. Mark's Cathedral, Korčula
+search: Palma Cathedral apse exterior
+search: Catedral de Mallorca ábside exterior
+search: Santa Maria del Pi façana
+search: Santa Maria del Pi Barcelona facade
+cat: Category:Basílica de Santa Maria del Pi

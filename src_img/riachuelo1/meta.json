@@ -1,0 +1,49 @@
+{
+ "meta": [
+  {
+   "title": "File:Cine palacio rio.jpg",
+   "mime": "image/jpeg",
+   "duration": null,
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cine_palacio_rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cine_palacio_rio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1536,
+   "h": 1864,
+   "page": "https://commons.wikimedia.org/wiki/File:Cine_palacio_rio.jpg",
+   "license": "Public domain",
+   "artist": "Borowskki",
+   "credit": "Own work",
+   "date": "2009-12-03",
+   "desc": "Cine Palacio, Rio de Janeiro city, Brazil",
+   "width_req": 1600,
+   "from": "cat: Category:Cine Palácio (Rio de Janeiro)",
+   "file": "000_Cine_palacio_rio.jpg"
+  },
+  {
+   "title": "File:CentroRio-TeatroRiachuelo1.jpg",
+   "mime": "image/jpeg",
+   "duration": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/CentroRio-TeatroRiachuelo1.jpg/1920px-CentroRio-TeatroRiachuelo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "orig": "https://upload.wikimedia.org/wikipedia/commons/f/fa/CentroRio-TeatroRiachuelo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 2879,
+   "h": 3838,
+   "page": "https://commons.wikimedia.org/wiki/File:CentroRio-TeatroRiachuelo1.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Fulviusbsas",
+   "credit": "Own work",
+   "date": "2023-08-22 10:53:49",
+   "desc": "Former Cine Palacio (nowadays Teatro Riachuelo) in downtown Rio de Janeiro, Brazil.",
+   "width_req": 1600,
+   "from": "cat: Category:Cine Palácio (Rio de Janeiro)",
+   "file": "001_CentroRio-TeatroRiachuelo1.jpg"
+  }
+ ],
+ "categories": {
+  "Category:Teatro Riachuelo Rio": [
+   "Category:Teatro Riachuelo Rio"
+  ],
+  "Category:Cine Palácio (Rio de Janeiro)": [
+   "Category:Cine Palácio (Rio de Janeiro)"
+  ]
+ },
+ "clips": []
+}

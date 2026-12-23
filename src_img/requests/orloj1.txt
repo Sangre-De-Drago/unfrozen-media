@@ -1,0 +1,16 @@
+# Prague Orloj: the Old Town Hall with its tower and the clock on it, today and in May 1945 - candidates at a small width.
+# Owner 21.12.2026 20:11: go-ahead to download and use the files needed for the Orloj reels; 23.12.2026 09:19: show the building itself, not only the clock.
+width: 360
+file: File:20190204 OldTownHall 3795 (32521634057).jpg
+file: File:20190204 OldTownHall 3740 (46740257864).jpg
+file: File:Astronomical clock (orloj) vertorama.jpg
+file: File:Astronomical clock in Old Town Prague.jpg
+file: File:Pražské povstání, vypálená Staroměstská radnice 01.jpg
+file: File:Pražské povstání, vypálená Staroměstská radnice 03.jpg
+file: File:Pražské povstání, vypálená Staroměstská radnice 04.jpg
+search: vypálená Staroměstská radnice
+search: Staroměstská radnice 1945
+search: AlfvanBeem Prague Old Town Hall tower
+search: Old Town Hall Prague tower haslicense:unrestricted
+search: Old Town Hall Prague tower haslicense:attribution
+search: Staroměstská radnice věž orloj

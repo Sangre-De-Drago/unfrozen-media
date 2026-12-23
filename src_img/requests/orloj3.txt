@@ -1,0 +1,9 @@
+# Prague Orloj: the chosen photos of the Old Town Hall at a working size. Licences read from Commons (orloj1, orloj2 meta.json): CC BY 2.0 (Lascar, MAngeluX, Donald Judge), CC0 (Rijksmuseum).
+# Owner 21.12.2026 20:11: go-ahead to download and use the files needed for the Orloj reels; 23.12.2026 09:19: show the building itself, not only the clock.
+width: 2560
+file: File:Lascar Old Town Hall (Staromestská radnice) and Astronomical Clock (Orloj) (4501597341).jpg
+file: File:Ayuntamiento de Praga (28850037934).jpg
+file: File:17.12.23 Prague 108 (53409303103).jpg
+width: 1920
+file: File:Oude raadhuis in Praag Prag. Altstädter Rathaus (titel op object), RP-F-F16055.jpg
+file: File:Astronomisch uurwerk aan het Oudestadsraadhuis in Praag Prag. Astronomische Uhr am Altst.Rathause (titel op object), RP-F-F16054.jpg

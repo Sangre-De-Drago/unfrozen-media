@@ -1,0 +1,17 @@
+# Labyrinth series (unfrozen-pipeline labyrinth/): the portrait by Bartolomeo Veneto, the floor and the west wall of Chartres, the relief of Halebidu.
+# Licences read on Commons, 24.12.2026: public domain (Veneto 0006; Rama 2857; the Lassus drawings), CC BY-SA 4.0 (Sailko; Ludvig14; Trimurthypapu),
+# CC BY-SA 3.0 (Bilby), CC BY-SA 2.0 (Patrick from Compiegne).
+# Owner 24.12.2026 ~13:50, on the card with these 10 files: "Так, завантажуй і показуй" (credit in the frame, licence line in the caption, frames with them stay free).
+width: 6000
+file: File:Veneto 0006.jpg
+file: File:Bartolomeo veneto, ritratto di gentiluomo, 1510-15 ca. (cambridge, fitzwilliam museum) 04 labirinto.jpg
+file: File:Bartolomeo veneto, ritratto di gentiluomo, 1510-15 ca. (cambridge, fitzwilliam museum) 02 vela spezzata.jpg
+file: File:Chartres (Eure-et-Loir) - Cathédrale Notre-Dame - Le labyrinthe (40894318303).jpg
+file: File:Chartres cathedral 2857.jpg
+file: File:BELUR CHANNAKESHAVA TEMPLE.jpg
+file: File:Halebid2.JPG
+width: 3840
+file: File:Chartres Notre-Dame Windows143 018 2885.jpg
+width: 6000
+file: File:Monografie de la Cathedrale de Chartres - 01 Plan au-dessus du sol - Gravure.jpg
+file: File:Monografie de la Cathedrale de Chartres - 04 Facade occidentale - Gravure (cropped).jpg

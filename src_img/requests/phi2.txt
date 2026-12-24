@@ -1,0 +1,38 @@
+# Carousel topics 3 and 5 (unfrozen-pipeline phi/): Borujerdi House, Kashan; the chapel of the Chateau d'Anet (free files only)
+# Licences read on Commons, 24.12.2026: CC BY 2.0 (reibai; Julia Maudlin; audinou; Daniel Hennemand; Elliott Brown), no known restrictions (Cornell University Library), CC0 (The Met; Rijksmuseum; Antoine Rex), public domain (Pfnor; Moreau-Nelaton).  No CC BY-SA files.
+# Owner 24.12.2026 22:13, in reply to the question whether to fetch 101 free files from Wikimedia Commons in four requests
+# (Campidoglio and Medusa; Kashan and Anet; Boeckler and the Knossos coins; luopan, owl and turtle) and whether to take eight CC BY-SA
+# photographs for Amiens and Anet with the authors credited and the reel under the same licence, as with the castle on 11.12: "Так"
+width: 2600
+file: File:Pool and Wind Tower, Borujerdi House, Kashan (51179131013).jpg
+file: File:Ceiling with Alabaster Skylight, Borujerdi House, Kashan (14471808901).jpg
+file: File:Wall and Ceiling, Borujerdi House, Kashan (14473996984).jpg
+file: File:Borujerdis House (6223539415).jpg
+file: File:Borujerdi House (6224056376).jpg
+file: File:Borujerdi House (6224056640).jpg
+file: File:Borujerdis House (6224058538).jpg
+file: File:Borujerdis House (6223538121).jpg
+file: File:Borujerdis House (6223538391).jpg
+file: File:Borujerdis House (6224060308).jpg
+file: File:Borujerdis House (6224060602).jpg
+file: File:Borujerdis House (6224061252).jpg
+file: File:Borujerdis House (6223539977).jpg
+file: File:Borujerdis House (6223541393).jpg
+file: File:Borujerdis House (6223541675).jpg
+file: File:Borujerdis House (6223541975).jpg
+file: File:Borujerdis House (6224065584).jpg
+file: File:Château, Anet. Detail of the Chapel (Interior) (3485972169).jpg
+file: File:Château, Anet. The Chapel (Interior) (3486788490).jpg
+file: File:Château, Anet. Detail of the Chapel (Interior) (3486805638).jpg
+file: File:Château, Anet. Detail of the Cupola (Interior) (3486808568).jpg
+file: File:ChateaudAnetChapelle01.jpg
+file: File:Chateau d'anet 001.jpg
+file: File:Chateau d'Anet, chapelle.jpg
+file: File:Chateau Anet Chapel01.jpg
+file: File:Monographie du château d'Anet 88956.jpg
+file: File:Château d'Anet, Anet, Eure-et-Loir, extérieur 1.jpg
+width: 3600
+file: File:Cross sections of the Chapel at Chateau d'Anet MET DP834471.jpg
+file: File:Cross sections of the Chapel at Chateau d'Anet MET DP834463.jpg
+file: File:Cross sections of the Chapel at Chateau d'Anet MET DP834462.jpg
+file: File:Gezicht op Château d'Anet in vogelvluchtperspectief, RP-P-1957-606-188.jpg

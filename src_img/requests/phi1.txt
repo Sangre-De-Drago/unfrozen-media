@@ -1,0 +1,35 @@
+# Carousel topics 1-2 (unfrozen-pipeline phi/): Piazza del Campidoglio, Rome; the Medusa floor (Getty 71.AH.110, Palazzo Massimo)
+# Licences read on Commons, 24.12.2026: public domain (Jensens; Giuseppe Vasi), CC0 (Wilfredo Rodriguez; Serghei Topor; The Met; Rijksmuseum; J. Paul Getty Museum; Fabrizio Garrisi), CC BY 2.0 (Luca Galli; 4con; Richard Mortel), CC BY 3.0 (Mister No).  No CC BY-SA files.
+# Owner 24.12.2026 22:13, in reply to the question whether to fetch 101 free files from Wikimedia Commons in four requests
+# (Campidoglio and Medusa; Kashan and Anet; Boeckler and the Knossos coins; luopan, owl and turtle) and whether to take eight CC BY-SA
+# photographs for Amiens and Anet with the authors credited and the reel under the same licence, as with the castle on 11.12: "Так"
+width: 2600
+file: File:Piazza del Campidoglio Roma.jpg
+file: File:Piazza del Campidoglio with the Marcus Aurelius replica, Rome.jpg
+file: File:Piazza del Campidoglio with the Marcus Aurelius replica, Rome 02.jpg
+file: File:Marcus Aurelius replica on the Piazza del Campidoglio, Rome.jpg
+file: File:Piazza del Campidoglio, Rome (25918340096).jpg
+file: File:Piazza del Campidoglio, Rome (25849280741).jpg
+file: File:Piazza del Campidoglio, Rome (25315516593).jpg
+file: File:Campidoglio (14784814656).jpg
+file: File:Campidoglio, Capitol Hill (3965709360).jpg
+file: File:Roma-palazzo nuovo.jpg
+file: File:Piazza del Campidoglio - panoramio (1).jpg
+width: 3800
+file: File:View of the Campidoglio as re-designed by Michelangelo from the 'Speculum Romanae Magnificentiae' MET DP844272.jpg
+file: File:Speculum Romanae Magnificentiae- View of the Roman Capitol MET DP826752.jpg
+file: File:Piazza del Campidoglio Speculum Romanae Magnificentiae (serietitel), RP-P-1999-85.jpg
+file: File:Capitolijn in Rome volgens herwerking Michelangelo, RP-P-1906-2111.jpg
+width: 2800
+file: File:Campidoglio stampa antica.jpg
+file: File:Giuseppe Vasi - Place du Capitole.jpg
+file: File:Palazzo di Campidoglio (77564096).jpg
+width: 4000
+file: File:Mosaic floor with head of Medusa - Getty Museum (71.AH.110).jpg
+width: 2600
+file: File:Mosaic floor with head of Medusa, center face - Getty Museum (71.AH.110).jpg
+file: File:PalazzoMassimo-MosaicMedusa.jpg
+file: File:Mosaic with head of Medusa, late 1st - early 2nd century CE; Palazzo Massimo alle Terme, Rome.jpg
+file: File:Mosaico con testa di Medusa, fine I - metà II sec. d.C. Museo Nazionale Romano -FG1.jpg
+file: File:Mosaico con testa di Medusa, fine I - metà II sec. d.C. Museo Nazionale Romano -FG2.jpg
+file: File:Mosaico con testa di Medusa, fine I - metà II sec. d.C. Museo Nazionale Romano -FG3.jpg

@@ -1,0 +1,35 @@
+# Carousel topics 4 and 7 (unfrozen-pipeline phi/, labyrinth/): Boeckler, Architectura Curiosa Nova 1664, part 4 (BnF Gallica scans); coins of Knossos with the labyrinth
+# Licences read on Commons, 24.12.2026: public domain (BnF Gallica), CC BY 2.0 (Tilemahos Efthimiadis), CC0 (Bautsch).  No CC BY-SA files.
+# Owner 24.12.2026 22:13, in reply to the question whether to fetch 101 free files from Wikimedia Commons in four requests
+# (Campidoglio and Medusa; Kashan and Anet; Boeckler and the Knossos coins; luopan, owl and turtle) and whether to take eight CC BY-SA
+# photographs for Amiens and Anet with the authors credited and the reel under the same licence, as with the castle on 11.12: "Так"
+width: 1017
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (166 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (167 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (168 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (169 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (170 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (171 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (172 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (173 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (174 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (175 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (176 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (177 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (178 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (179 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (181 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (182 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (183 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (184 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (189 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (190 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (191 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (193 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (194 of 201).jpg
+file: File:Illustrations de Architectura curiosa nova, c'est-à-dire Architecture es jets d'eau nouveaux curieux, ingénieux... - George André Böckler et Abraham Aubry, dess. et grav. ; Geroges André Böckler... - btv1b21001028 (195 of 201).jpg
+width: 2700
+file: File:Silver stater, Knossos (Labyrinth).jpg
+file: File:Knossos (Labyrinth) (3543508230).jpg
+file: File:Coin.Minotaur.Knossos.P1057165.jpg
+file: File:Coin.Labyrinth.Knossos.P1057166.jpg

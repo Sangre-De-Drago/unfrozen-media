@@ -1,0 +1,23 @@
+# Carousel topics 6, 8, 9 (unfrozen-pipeline phi/): turtle shells; luopan; the great grey owl
+# Licences read on Commons, 24.12.2026: CC0 (Marsupium; A. Sigachev; A. de la Paz Franco; Bernard Spragg), CC BY 4.0 (Wellcome Collection), public domain (U.S. Fish and Wildlife Service, Alaska Region; Bernard Spragg; The Vanished Empire), CC BY 2.0 (Andy Witchger), CC BY 3.0 (R. W. Williams).  No CC BY-SA files.
+# Owner 24.12.2026 22:13, in reply to the question whether to fetch 101 free files from Wikimedia Commons in four requests
+# (Campidoglio and Medusa; Kashan and Anet; Boeckler and the Knossos coins; luopan, owl and turtle) and whether to take eight CC BY-SA
+# photographs for Amiens and Anet with the authors credited and the reel under the same licence, as with the castle on 11.12: "Так"
+width: 2600
+file: File:Luopan - Whipple Wh.0075.jpg
+file: File:Museum of the Middle Urals - Chinese luopan.jpg
+file: File:Wooden geomantic compass and perpetual calendar, Chinese. To Wellcome L0058623.jpg
+file: File:Wooden geomantic compass and perpetual calendar, Chinese. Pl Wellcome L0058624.jpg
+file: File:Wooden geomantic compass and perpetual calendar, Chinese. Pl Wellcome L0058625.jpg
+file: File:A CHINESE GEOMANTIC COMPASS-The Vanished Empire.png
+file: File:Great gray owl head.jpg
+file: File:Giant-faced owl. (52976965582).jpg
+file: File:Great Grey Owl (Strix nebulosa) (37310719232).jpg
+file: File:Great Gray Owl - HWY 61 - Split Rock (32555622722).jpg
+file: File:Great Gray Owl, Sax Zim (23699504176).jpg
+file: File:Caparazones de tortuga en Museo Universitario de Historia Natural "Dr. Manuel M.Villada" 01.jpg
+file: File:Caparazones de tortuga en Museo Universitario de Historia Natural "Dr. Manuel M.Villada" 02.jpg
+file: File:Caparazones de tortuga en Museo Universitario de Historia Natural "Dr. Manuel M.Villada" 03.jpg
+file: File:Caparazones de tortuga en Museo Universitario de Historia Natural "Dr. Manuel M.Villada" 04.jpg
+file: File:Caparazones de tortuga en Museo Universitario de Historia Natural "Dr. Manuel M.Villada" 05.jpg
+file: File:Top and bottom shell fossil Cf Chrysemys picta 01.jpg

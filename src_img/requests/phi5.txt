@@ -1,0 +1,15 @@
+# Carousel topics 3 and 4 (unfrozen-pipeline phi/, labyrinth/): the eight CC BY-SA photographs - the chapel of the Chateau d'Anet (dome and floor) and the labyrinth of Amiens Cathedral.
+# Licences read on Commons, 24.12.2026: CC BY-SA 2.0 (Jean Robert Thibault), CC BY-SA 2.5 (Piero d'Houin), CC BY-SA 3.0 (Binche; Bulo78; Martial Bacquet), CC BY-SA 4.0 (Zairon; Jamain; GFreihalter).
+# A reel that shows one of them carries the author's credit on screen and in the caption and is shared under the same licence.
+# Owner 24.12.2026 22:13, in reply to the question whether to fetch 101 free files from Wikimedia Commons in four requests
+# (Campidoglio and Medusa; Kashan and Anet; Boeckler and the Knossos coins; luopan, owl and turtle) and whether to take eight CC BY-SA
+# photographs for Amiens and Anet with the authors credited and the reel under the same licence, as with the castle on 11.12: "Так"
+width: 3000
+file: File:ChapelleAnet3.JPG
+file: File:Château d'Anet - Anet - Eure-et-Loir - France - Mérimée PA00096955 (52).jpg
+file: File:Chateau Anet - intérieur chapelle.jpg
+file: File:Chateau Anet Chapelle Interieure.JPG
+file: File:Labyrinthe de la Cathédrale Notre-Dame d'Amiens.jpg
+file: File:Amiens Cathédrale Notre-Dame Innen Fußbodenlabyrinth.jpg
+file: File:Cathédrale d'Amiens, centre du labyrinthe J1.jpg
+file: File:Amiens (80) Cathédrale Notre-Dame Labyrinthe 088.jpg

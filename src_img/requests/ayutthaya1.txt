@@ -1,0 +1,23 @@
+# Wat Phra Si Sanphet, Ayutthaya (three bell-shaped chedis): photos for the reel (unfrozen-pipeline ayutthaya/).
+# Licences read on Commons, 24.12.2026: CC BY 4.0 (Supanut Arunoprayote), CC0 (Gary Todd; Rijksmuseum), CC BY 2.0 (Luca Nebuloni), CC BY 3.0 (Irwan Shah Bin Abdullah).  No CC BY-SA files.
+# Owner 24.12.2026 17:37, in reply to the question whether to fetch these 17 photos: "Скасуй що потрібно і працюй"
+# (read as "скачай"; his answer to the same question for the Mark Twain Tree was "Качай все що потрібно.")
+width: 10353
+file: File:Three Chedis of Wat Phra Si Sanphet 20231230.jpg
+width: 3840
+file: File:Three Chedis of Wat Phra Si Sanphet 20231230 (II).jpg
+file: File:Three Chedi(s) of Wat Phra Si Sanphet.jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (45580989345).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (44652982690).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (45758813984).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (46493814891).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (31540422637).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (31541632237).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (32597887408).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (46469734841).jpg
+file: File:Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (46492715261).jpg
+file: File:Ayutthaya Model of Wat Phra Si Sanphet (45770966324).jpg
+file: File:Ayutthaya Model of Wat Phra Si Sanphet (44677442500).jpg
+file: File:Thailand 2015 (20656375989).jpg
+file: File:Wat Phra Si Sanphet Ayutthaya at night.jpg
+file: File:View of Iudea (Ayutthaya), Capital of Siam ca. 1662 (SK-A-4477).jpg

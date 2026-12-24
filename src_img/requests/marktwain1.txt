@@ -1,0 +1,18 @@
+# The Mark Twain Tree (giant sequoia, Big Stump, California, felled in 1891): photos for the reel (unfrozen-pipeline marktwain/).
+# Licences read on Commons, 24.12.2026: public domain (C. C. Curtis 1891-92; the museum postcard; Gene Daniels 1972, U.S. National Archives),
+# CC BY 4.0 (Vicpeters), CC BY 2.0 (David Fulmer; José María Mateos).  No CC BY-SA files.
+# Owner 24.12.2026 13:23, on the list of these 12 photos: "Качай все що потрібно."
+width: 3000
+file: File:End of Mark Twain Log, Diameter 18 Ft - C. C. Curtis c. 1892.jpg
+file: File:Mark-twain-tree-1.jpg
+file: File:Mark-Twain-Undercut.jpg
+file: File:Mark-twain-tree-2.jpg
+width: 4032
+file: File:Mark Twain Tree cross section at American Museum of Natural History.jpg
+file: File:Mark-twain-tree-4.jpg
+file: File:Mark-twain-tree-3.jpg
+file: File:Section of California big tree, The American Museum of Natural History, New York (NBY 24463).jpg
+file: File:THE MARK TWAIN STUMP, FELLED IN 1891 - NARA - 542721.jpg
+file: File:Big Stump Grove Stump.jpg
+file: File:Natural History Museum (23).jpg
+file: File:Natural History Museum (24).jpg

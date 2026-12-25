@@ -1,0 +1,8 @@
+# Carousel topic 1 (unfrozen-pipeline phi/, campidoglio/): two photographs of the Piazza del Campidoglio seen from above, both CC BY-SA.
+# Licences read on Commons, 24.12.2026: CC BY-SA 2.0 (Bruno from Roma), CC BY-SA 4.0 (Paolo Monti, BEIC).
+# A reel that shows one of them carries the author's credit on screen and in the caption and is shared under the same licence.
+# Owner 25.12.2026 07:58: his reply to the digest of 25.12 (07:30-07:57), whose closing question asked whether to delete five cache files of the Scott reel
+# and whether to download these two CC BY-SA photographs for the Campidoglio, begins with "Так."; at 08:00 he was told how this was read and did not object.
+width: 3000
+file: File:Piazza del Campidoglio (7848994650).jpg
+file: File:Paolo Monti - Servizio fotografico (Roma, 1966) - BEIC 6329127.jpg

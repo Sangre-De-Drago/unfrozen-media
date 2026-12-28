@@ -1,0 +1,28 @@
+# Sagrada Familia (unfrozen-pipeline sagrada/): the magic square of the Passion facade, Duerer's square of 1514, the towers in 2026, the nave and its columns, old photographs and drawings.
+# Licences read on Commons through its API, 28.12.2026: public domain, CC0, CC BY 2.0, CC BY 3.0, CC BY 4.0. No CC BY-SA file in this request.
+width: 4000
+file: File:Sagrada Familia - magic square (3403562878).jpg
+file: File:Sagrada familia detail 4×4 magic square - panoramio.jpg
+file: File:Sagrada Familia - Amantes (Cuadrado mágico).jpg
+file: File:Albrecht Dürer, Melencolia I, 1514, NGA 6640.jpg
+file: File:View of Sagrada Familia 2026.jpg
+file: File:Fachada de la Sagrada Familia - 2026 - a.jpg
+file: File:Temple Expiatori de la Sagrada Família (85713).jpg
+file: File:Passion Façade from Ground, Sagrada Família, Barcelona, 2023.jpg
+file: File:Sagrada Familia, Passion Facade (17) (31151198362).jpg
+file: File:Barcelona and the Sagrada Famillia (33187347438).jpg
+file: File:Nave of Sagrada Família, Barcelona, 2023.jpg
+file: File:Sagrada Familia, interior (12) (31275297495).jpg
+file: File:Sagrada Familia, interior view (2) (30466434773).jpg
+file: File:Sagrada Familia, interior view (9) (31158997451).jpg
+file: File:Just Look Up (107383781).jpeg
+file: File:Sagrada Família, Barcelona, Catalonia, Spain.jpg
+file: File:Sagrada Familia Ceiling 6 (5839825934).jpg
+file: File:Sagrada Familia Multiple Columns (5839245513).jpg
+file: File:Sagrada familia column.JPG
+file: File:Sagrada Familia bosque de columnas.JPG
+file: File:Sagrada Familia in Barcelona 02.jpg
+file: File:Spanje, Barcelona, SFA022829620.jpg
+file: File:Taller SF (1926).jpg
+file: File:Sagrada Familia-sección corrected.jpg
+file: File:Plans for Gaudi's Sagrada Familia, Sagrada Familia Museum I.JPG

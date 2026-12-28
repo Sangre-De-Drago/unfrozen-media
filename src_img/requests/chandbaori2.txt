@@ -1,0 +1,4 @@
+# Chand Baori (unfrozen-pipeline chandbaori/, second set of trials): one more view down the steps.
+# Licence read on Commons through its API, 28.12.2026: CC0 (Sharadvohra, 2019).
+width: 4000
+file: File:Chand Baori Abhaneri 24March.jpg

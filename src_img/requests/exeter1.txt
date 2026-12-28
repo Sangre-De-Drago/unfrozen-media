@@ -1,0 +1,19 @@
+# Exeter Cathedral (unfrozen-pipeline isles/exeter): the west front and its great window from outside and from inside, the nave vault, the minstrels' gallery, the clock.
+# Licences read on Commons through its API, 28.12.2026: public domain, CC0, CC BY 2.0, CC BY 3.0 AT, CC BY 4.0. No CC BY-SA file in this request.
+width: 4000
+file: File:Exeter. Cathedral Front LCCN2017659193.jpg
+file: File:Exeter Cathedral facade (1).JPG
+file: File:Exeter Cathedral facade (2).JPG
+file: File:Exeter Cathedral facade (3).JPG
+file: File:Exeter Cathedral facade (4).JPG
+file: File:Exeter Cathedral facade (5).JPG
+file: File:Stained glass window of Exeter Cathedral.jpg
+file: File:Exeter Cathedral, west window (36054517854).jpg
+file: File:Westzijde van de Kathedraal van Exeter Exeter Cathedral. West Front. (titel op object), RP-F-F01135-BF.jpg
+file: File:West Front, Exeter Cathedral - George Nattress - 131-1975.jpg
+file: File:Exeter Cathedral, west end (18481867488).jpg
+file: File:Exeter cathedral.JPG
+file: File:Exeter Cathedral, stained glass windows (05).JPG
+file: File:Exeter Cathedral 9550.jpg
+file: File:Exeter Cathedral astronomical clock 2013-09-09.jpg
+file: File:Minstrels Gallery, Exeter Cathedral, 1886 - Charles Pinn - 56-1928-3.jpg

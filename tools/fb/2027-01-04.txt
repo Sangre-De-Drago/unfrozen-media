@@ -1,0 +1,17 @@
+https://sangre-de-drago.github.io/unfrozen-media/drafts/xpost1231/castle.mp4
+
+A castle or a machine part? 🔔
+
+A what-if. Castel del Monte (Italy, about 1240) has eight towers. Turn a wheel with eight teeth 12.5 times a second and it chops the air 100 times a second: you hear 100 Hz, a little above a low G. That is how a siren works. In the first seconds every passing tower is one tick, until the ticks melt into that note.
+
+12.5 turns a second is 750 a minute - exactly the speed of an electric motor with 8 poles on a 50 Hz grid. Inside a motor the coils sit in a ring, much like the towers round the castle's court: the current steps from coil to coil and pulls the magnet round.
+
+Then I drew an 8-pole machine and turned the drawing into sound with my own method. Main tone: B4 (487 Hz).
+
+So why did an emperor build on 8? Nobody knows 👇
+
+Sound: a synthesized bell, not a recording. The sand pattern is a simulation. The spinning castle is the photograph from straight above, turned; the machine is my schematic drawing.
+
+Photos of Castel del Monte: "Fly over the castle" by Calogero77 and "Castel del monte la corona di Puglia" by D.belfiore, CC BY-SA 4.0, via Wikimedia Commons (cropped, turned, drawn over). This video is shared under the same licence, CC BY-SA 4.0. Photo of the motor: "Floppy drive spindle motor open" by Sebastian Koppehel, CC BY 3.0, via Wikimedia Commons (cropped, coils lit).
+
+#casteldelmonte #electricmotor #physics #siren #geometry
